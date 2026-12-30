@@ -1,48 +1,28 @@
-import Link from "next/link";
-import Hero from "@/components/Hero";
+import type { Metadata } from "next";
+import Image from "next/image";
+import Header from "@/components/Header";
 import PostList from "@/components/PostList";
-import Services from "@/components/Services";
-import TopicList from "@/components/TopicList";
 import { getPosts } from "@/lib/posts";
 
-const wrap = { maxWidth: 900 };
-const block = { paddingTop: 48, paddingBottom: 24 };
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function HomePage() {
   return (
     <>
-      <Hero />
-
-      <section className="section" style={block}>
-        <div className="container" style={wrap}>
-          <h2 className="sectionTitle">What we publish</h2>
-          <TopicList />
+      <Header />
+      <div className="masthead">
+        <div className="wrap">
+          <h1>
+            AI, tried
+            <br />
+            and explained.
+          </h1>
+          <Image src="/oos-logo.svg" alt="Out of Scope AI Labs logo" width={370} height={365} priority unoptimized />
         </div>
-      </section>
-
-      <section className="section" style={block}>
-        <div className="container" style={wrap}>
-          <div className="sectionHead">
-            <h2 className="sectionTitle">Latest posts</h2>
-            <Link href="/blog" className="textLink">
-              All posts
-            </Link>
-          </div>
-          <PostList posts={getPosts().slice(0, 3)} />
-        </div>
-      </section>
-
-      <section className="section" style={{ ...block, paddingBottom: 72 }}>
-        <div className="container" style={wrap}>
-          <div className="sectionHead">
-            <h2 className="sectionTitle">What we do for companies</h2>
-            <Link href="/work" className="textLink">
-              How we work
-            </Link>
-          </div>
-          <Services />
-        </div>
-      </section>
+      </div>
+      <main className="wrap">
+        <PostList posts={getPosts()} />
+      </main>
     </>
   );
 }

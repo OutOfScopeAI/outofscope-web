@@ -37,7 +37,7 @@ export function GET() {
     <title>Out of Scope AI Labs</title>
     <link>${SITE}</link>
     <atom:link href="${SITE}/rss.xml" rel="self" type="application/rss+xml" />
-    <description>Weekly AI news, AI use cases, and practical series on using AI well and running local LLMs.</description>
+    <description>Out of Scope AI Labs tries AI models and ideas, and explains what happens in plain words.</description>
     <language>en</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${items}

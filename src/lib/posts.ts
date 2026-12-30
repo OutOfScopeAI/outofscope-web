@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-import { isTopic, type TopicKey } from "@/lib/topics";
+import { TOPICS, isTopic, type TopicKey } from "@/lib/topics";
 
 const CONTENT_PATH = path.join(process.cwd(), "content", "blog");
 
@@ -49,4 +49,10 @@ export function getPosts(): Post[] {
 
 export function getPost(slug: string): Post | undefined {
   return getPosts().find((p) => p.slug === slug);
+}
+
+/** Topics with at least one published post. */
+export function getActiveTopics(): TopicKey[] {
+  const used = new Set(getPosts().map((p) => p.topic));
+  return (Object.keys(TOPICS) as TopicKey[]).filter((key) => used.has(key));
 }

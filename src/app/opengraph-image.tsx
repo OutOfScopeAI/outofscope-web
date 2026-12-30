@@ -5,8 +5,5 @@ export const size = ogSize;
 export const contentType = "image/png";
 
 export default function OpenGraphImage() {
-  return ogImage({
-    kicker: "Intelligence beyond boundaries",
-    title: "Make AI work in your company.",
-  });
+  return ogImage("AI, tried and explained.");
 }

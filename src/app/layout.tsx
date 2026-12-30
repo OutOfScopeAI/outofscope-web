@@ -1,12 +1,9 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import FixedMailCTA from "@/components/FixedMailCTA";
 import { Analytics } from "@vercel/analytics/next";
 
-const description =
-  "Out of Scope AI Labs helps companies use AI effectively and run language models on infrastructure they control.";
+const description = "Out of Scope AI Labs tries AI models and ideas, and explains what happens in plain words.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://outofscope.ai"),
@@ -22,10 +19,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
-        <Navbar />
-        <main>{children}</main>
+        {children}
         <Footer />
-        <FixedMailCTA />
         <Analytics />
       </body>
     </html>
