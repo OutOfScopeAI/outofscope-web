@@ -1,6 +1,11 @@
+import Link from "next/link";
 import Image from "next/image";
 
-const navItems = [{ label: "Blog", href: "/blog" }, {label: "Origin & Philosophy", href: "/origin" }];
+const navItems = [
+  { label: "Blog", href: "/blog" },
+  { label: "About", href: "/origin" },
+  { label: "Work with us", href: "/work" },
+];
 
 export default function Navbar() {
   return (
@@ -24,19 +29,19 @@ export default function Navbar() {
           gap: 16,
         }}
       >
-        <a href="/" style={{ display: "flex", alignItems: "center", gap: 12 }}>
+        <Link href="/" style={{ display: "flex", alignItems: "center", gap: 12 }}>
           <Image src="/logo.png" alt="OOS logo" width={38} height={38} priority />
           <div style={{ display: "flex", flexDirection: "column", lineHeight: 1.1 }}>
             <span style={{ fontWeight: 850, letterSpacing: "-0.02em" }}>OOS</span>
-            <span style={{ fontSize: 12, color: "var(--muted)" }}>
+            <span className="navTagline">
               Intelligence beyond boundaries
             </span>
           </div>
-        </a>
+        </Link>
 
-        <nav style={{ display: "flex", alignItems: "center", gap: 14 }}>
+        <nav style={{ display: "flex", alignItems: "center", gap: 20 }}>
           {navItems.map((i) => (
-            <a
+            <Link
             key={i.href}
             href={i.href}
             style={{
@@ -46,11 +51,9 @@ export default function Navbar() {
             }}
           >
             {i.label}
-          </a>
+          </Link>
           ))}
 
-          {/* Primary CTA */}
-         
         </nav>
       </div>
     </header>

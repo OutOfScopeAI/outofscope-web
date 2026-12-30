@@ -1,0 +1,86 @@
+---
+title: "What Is Vibe Coding? A New Abstraction Layer in Software"
+description: "A look at vibe coding with academic depth and production standards in mind."
+date: 2026-02-07
+published: true
+category: "field-notes"
+---
+
+## Turning theory into production
+
+Software development is on the edge of a transformation unlike any before it, thanks to **large language models (LLMs)**. In early 2024, AI-assisted programming was an advanced form of code completion: the model finished what you were typing and saved you some time. By 2025, partly autonomous models had arrived that could solve a task on their own from a single prompt and produce solutions across many files. The developer's job is moving toward telling the AI what to do and reviewing the result, much like an **orchestra conductor**. In the tech world, this new approach is called vibe coding.
+
+## What is vibe coding?
+
+The term took off in February 2025 with this observation from Andrej Karpathy, which echoed across the software community:
+
+<Tweet id="1886192184808149383" />
+
+What Karpathy meant was simple: use an AI coding tool, state your intent, and trust the "vibe" until the code works. It may sound far-fetched, but the fast-growing abilities of LLMs explain why this approach became possible now.
+
+![Diagram of the abstraction layers of programming](/static/vibe-coding-1.png)
+*Figure 1: Abstraction layers in the history of software, from machine code to natural language.*
+
+### Why now?
+
+AI's ability to write code has gone through something like a phase change in recent months. New tools appear able to analyze a whole project, change several files, run the tests and fix their own mistakes. This wave of new capabilities, which emerged in early 2025, is pushing software teams to reorganize.
+
+What is behind the jump? First, advances in LLM architectures have given models much larger **context windows** and **reasoning** abilities. They no longer just predict your next line. They can plan the steps needed to reach a high-level goal and then carry them out. Second, the way we interact with AI has changed. In what we call chat-based programming, the developer and the AI keep up a continuous dialogue. The developer gives instructions; the AI adds code to various files, runs terminal commands, executes the tests and starts fixing things right away if they fail. Coding assistants have begun to behave like a fellow developer.
+
+So assistants that until recently suggested a few lines can now make multi-file changes and iterative fixes by themselves. In this loop, the developer manages the results and steps in when needed, instead of doing every step by hand. That is why 2025 stands out as the year vibe coding took root.
+
+> **Lab note:** For years we focused on writing the most efficient algorithm by hand. Today we see that real mastery lies in knowing how to guide an AI to write that algorithm well.
+
+---
+
+## What does "vibe" mean? A passing trend or a new abstraction?
+
+A vibe is a feeling or an atmosphere. Vibe coding means using AI to bring to life the feel, behavior and look you want an application to have. At its core, it is a shift from programming around **how do I do this** to programming around **what do I want**.
+
+In other words, vibe coding is a new abstraction layer. The developer describes the application's behavior, aesthetics and functionality in natural language, and AI agents turn that description into working code. High-level programming languages made life easier compared with machine code. Vibe coding does the same for writing code itself, and moves the developer into a higher-level role.
+
+The goal is to hand as much of the tedious coding detail as possible to the AI, so the developer can concentrate on design and functionality. Say you have the overall vibe of a web app in your head. The traditional way to turn that vision into code would be to spend hours building component structures and styling them with CSS. With vibe coding, you tell the AI model what you want. For example: "Create a user-friendly scheduling app with a modern interface." The model takes that request and starts producing the code behind it. The abstraction layer has moved from the code to a description in natural language.
+
+![An architect conducting AI agents like an orchestra](/static/vibe-coding-2.png)
+*Figure 2: A new way of working together: human vision, AI execution.*
+
+Vibe coding is a new **abstraction layer** on top of traditional languages. High-level languages such as Python and C++ abstracted machine code; vibe coding abstracts the act of writing code into natural language.
+
+---
+
+## Balancing academic depth and practical speed
+
+None of this means the developer steps aside. The developer becomes an editor and an architect. Let's be clear about one thing first: vibe coding does not mean throwing away academic knowledge. To make it work, you need your past experience and engineering instincts more than ever. Guiding, evaluating and correcting what the AI produces takes a solid technical background.
+
+If writing code is like putting up a building, then in vibe coding the AI lays the bricks for you. It still takes an architect's eye to make sure the wall rises in the right place, stands firm and follows the plan.
+
+We see vibe coding as a paradigm shift more than a trend. The history of software development is one of steadily rising abstraction layers, from machine code to assembly and on to high-level languages and libraries. AI-assisted vibe coding is writing the next chapter.
+
+---
+
+## The tools: Cursor, Claude Code and new assistants
+
+A change this deep brings new tools and platforms with it. A few names stand out today: Cursor, Claude Code, and similar command-line tools such as Aider.
+
+- [Cursor](https://cursor.com): Offers AI-assisted code completion, automatic rewriting to fix errors and, most importantly, a recently added "agent mode". Agent mode lets the AI make multi-step changes across a project from a single command. If you change a function's signature, Cursor can update its uses in every connected file. If you say "add a method to this class", it can add both the definition and the calls where they belong.
+- [Claude Code](https://docs.claude.com/en/docs/claude-code/overview): A big plus for developers who love the command line, because it adds AI to a workflow they already know. A developer working in VS Code, for example, can generate code by chatting with Claude Code in a terminal at the side of the screen.
+- [Aider](https://github.com/Aider-AI/aider): An open-source, community-built coding assistant for the command line. It appears to be strong at analyzing files.
+
+For now, Cursor and Claude Code are among the leaders in vibe coding tools. Claude seems to perform remarkably well at finding and fixing bugs, and at adding features in the right places, even in very large codebases. Google has also been testing a related idea with [Antigravity](https://antigravity.google/): running AI agents in a safe environment and presenting the results to the developer when the work is done.
+
+---
+
+## Conclusion: a change of mindset
+
+You are no longer only the author of the code. You are the conductor, and the lines of code are instruments in the AI's hands. The set of tools is rich, and each one supports vibe coding from a different angle. Whether you use a fully integrated IDE or a light command-line assistant, the aim is the same: to work more productively with AI.
+
+**In the next post:** We take vibe coding from demo to production. We will go through the architecture of a real RAG system layer by layer, and share how we design agent use, human oversight and observability.
+
+---
+
+### References
+
+1. [From Coder to Orchestrator: The future of software engineering with AI](https://humanwhocodes.com/blog/2026/01/coder-orchestrator-future-software-engineering)
+2. [IEEE Spectrum: Best AI Coding Tools Guide](https://spectrum.ieee.org/best-ai-coding-tools)
+3. [Thoughtworks: We Need to Talk About Vibe Coding](https://www.thoughtworks.com/en-us/insights/podcasts/technology-podcasts/vibe-coding)
+4. [AI to Code: The Definitive Guide to Winning AI Hackathons via Vibe Coding](https://lablab.ai/blog/ai-to-code-winning-hackathons-guide)

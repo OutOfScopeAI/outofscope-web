@@ -1,38 +1,48 @@
+import Link from "next/link";
 import Hero from "@/components/Hero";
-import HomeBlogPreview from "@/components/HomeBlogPreview";
+import PostList from "@/components/PostList";
+import Services from "@/components/Services";
+import TopicList from "@/components/TopicList";
+import { getPosts } from "@/lib/posts";
+
+const wrap = { maxWidth: 900 };
+const block = { paddingTop: 48, paddingBottom: 24 };
 
 export default function HomePage() {
   return (
     <>
       <Hero />
-      <HomeBlogPreview limit={3} />
 
-      {/* signature line (minimal) */}
-      <section className="section">
-  <div className="container" style={{ maxWidth: 900 }}>
-    <div
-      style={{
-        padding: "12px 0",
-        borderTop: "1px solid var(--border)",
-        borderBottom: "1px solid var(--border)",
-        display: "flex",
-        alignItems: "baseline",
-        justifyContent: "space-between",
-        gap: 14,
-        flexWrap: "wrap",
-      }}
-    >
-      <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap" }}>
-        <span style={{ fontWeight: 900, letterSpacing: "-0.02em" }}>
-          Haftalık Yapay Zekâ Bülteni
-        </span>
-        <span style={{ color: "var(--muted)", fontSize: 14 }}>
-          Yakında Yayında.
-        </span>
-      </div>
-    </div>
-  </div>
-</section>
+      <section className="section" style={block}>
+        <div className="container" style={wrap}>
+          <h2 className="sectionTitle">What we publish</h2>
+          <TopicList />
+        </div>
+      </section>
+
+      <section className="section" style={block}>
+        <div className="container" style={wrap}>
+          <div className="sectionHead">
+            <h2 className="sectionTitle">Latest posts</h2>
+            <Link href="/blog" className="textLink">
+              All posts
+            </Link>
+          </div>
+          <PostList posts={getPosts().slice(0, 3)} />
+        </div>
+      </section>
+
+      <section className="section" style={{ ...block, paddingBottom: 72 }}>
+        <div className="container" style={wrap}>
+          <div className="sectionHead">
+            <h2 className="sectionTitle">What we do for companies</h2>
+            <Link href="/work" className="textLink">
+              How we work
+            </Link>
+          </div>
+          <Services />
+        </div>
+      </section>
     </>
   );
 }

@@ -90,7 +90,7 @@ footer a:hover{
 }
 .btnPrimary{
   border-color: rgba(124,58,237,0.35);
-  background: linear-gradient(180deg, #ffffff 0%, rgba(124,58,237,0.08) 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f5effe 100%);
 }
 .btnPrimary:hover{ box-shadow: 0 10px 24px rgba(124,58,237,0.12); }
 .btnGhost:hover{ background: rgba(0,0,0,0.03); }
@@ -257,4 +257,84 @@ footer a:hover{
 .prose img {
   max-height: 520px;
   object-fit: contain;
+}
+
+/* Page furniture */
+.heroTitle{
+  font-size: clamp(38px, 7vw, 60px);
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  font-weight: 850;
+  margin: 0;
+  max-width: 14ch;
+  text-wrap: balance;
+}
+.pageTitle{
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin: 0 0 10px;
+}
+.sectionHead{
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.textLink{
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.sectionHead .textLink{ white-space: nowrap; }
+.textLink:hover{ color: var(--fg); }
+.topicNav{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0 0 24px;
+}
+.navTagline{ font-size: 12px; color: var(--muted); }
+.btnSolid{
+  background: var(--violet);
+  border-color: var(--violet);
+  color: #fff;
+}
+.btnSolid:hover{ background: #6d28d9; }
+.editorialMeta{ font-size: 14px; color: var(--muted); }
+.editorialTitle{ font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+.editorialDesc{ margin-top: 4px; color: var(--muted); max-width: 64ch; }
+.serviceRow{
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 4px 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: baseline;
+}
+.steps{
+  margin: 0 0 24px;
+  padding-left: 24px;
+  max-width: 64ch;
+}
+.steps li{ padding: 6px 0 6px 6px; }
+.steps li::marker{ color: var(--violet); font-weight: 700; }
+.workCta{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 56px;
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.prose{ line-height: 1.65; }
+.prose h2, .prose h3{ line-height: 1.25; }
+.prose p a:not(.btn), .prose li a{ text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 640px){
+  .serviceRow{ grid-template-columns: 1fr; }
+  .navTagline{ display: none; }
 }

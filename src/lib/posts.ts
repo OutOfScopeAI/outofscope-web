@@ -1,0 +1,52 @@
+import fs from "fs";
+import path from "path";
+import matter from "gray-matter";
+import { isTopic, type TopicKey } from "@/lib/topics";
+
+const CONTENT_PATH = path.join(process.cwd(), "content", "blog");
+
+export type Post = {
+  slug: string;
+  title: string;
+  description: string;
+  date: string; // YYYY-MM-DD
+  topic: TopicKey;
+  content: string;
+};
+
+// YAML turns an unquoted date into a Date object and leaves a quoted one as text.
+function toISODate(value: unknown, file: string): string {
+  const d = value instanceof Date ? value : new Date(String(value ?? ""));
+  if (Number.isNaN(d.getTime())) throw new Error(`${file}: missing or invalid "date"`);
+  return d.toISOString().slice(0, 10);
+}
+
+/** Published posts, newest first. Drafts (published: false) never leave this function. */
+export function getPosts(): Post[] {
+  if (!fs.existsSync(CONTENT_PATH)) return [];
+
+  return fs
+    .readdirSync(CONTENT_PATH)
+    .filter((file) => file.endsWith(".mdx"))
+    .flatMap((file) => {
+      const { data, content } = matter(fs.readFileSync(path.join(CONTENT_PATH, file), "utf8"));
+      if (data.published === false) return [];
+      if (!isTopic(data.category)) throw new Error(`${file}: unknown category "${data.category}"`);
+
+      return [
+        {
+          slug: file.replace(/\.mdx$/, ""),
+          title: String(data.title),
+          description: String(data.description ?? ""),
+          date: toISODate(data.date, file),
+          topic: data.category,
+          content,
+        },
+      ];
+    })
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function getPost(slug: string): Post | undefined {
+  return getPosts().find((p) => p.slug === slug);
+}

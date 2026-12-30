@@ -1,24 +1,12 @@
-import fs from "fs";
-import path from "path";
+import type { MetadataRoute } from "next";
+import { getPosts } from "@/lib/posts";
+import { TOPIC_KEYS } from "@/lib/topics";
 
-const CONTENT_PATH = path.join(process.cwd(), "content/blog");
+const SITE = "https://outofscope.ai";
 
-export default function sitemap() {
-  const files = fs.readdirSync(CONTENT_PATH);
-
-  const posts = files.map((file) => {
-    const slug = file.replace(".mdx", "");
-    return {
-      url: `https://outofscope.ai/blog/${slug}`,
-      lastModified: new Date(),
-    };
-  });
-
+export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    {
-      url: "https://outofscope.ai",
-      lastModified: new Date(),
-    },
-    ...posts,
+    ...["", "/work", "/blog", "/origin", ...TOPIC_KEYS.map((t) => `/topics/${t}`)].map((p) => ({ url: SITE + p })),
+    ...getPosts().map((p) => ({ url: `${SITE}/blog/${p.slug}`, lastModified: p.date })),
   ];
 }

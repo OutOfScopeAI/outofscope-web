@@ -1,52 +1,19 @@
+import Link from "next/link";
 export default function Hero() {
   return (
-    <section className="section">
+    <section className="section" style={{ paddingBottom: 24 }}>
       <div className="container" style={{ maxWidth: 900 }}>
-        <div style={{ padding: "40px 0" }}>
-          <div
-            style={{
-              fontSize: 14,
-              color: "var(--muted)",
-              marginBottom: 18,
-              letterSpacing: "0.02em",
-            }}
-          >
-            Out of Scope AI Labs
-          </div>
-
-          <h1
-            style={{
-              fontSize: 52,
-              lineHeight: 1.02,
-              letterSpacing: "-0.04em",
-              margin: 0,
-              fontWeight: 900,
-            }}
-          >
-            Intelligence beyond boundaries.
-          </h1>
-
-          <p
-            style={{
-              marginTop: 16,
-              fontSize: 18,
-              color: "var(--muted)",
-              maxWidth: "60ch",
-            }}
-          >
-            Teoriyi Üretime, Bilgiyi Sisteme Dönüştürüyoruz.
-          </p>
-
-          <div
-            style={{
-              marginTop: 26,
-              display: "flex",
-              gap: 24,
-              alignItems: "baseline",
-            }}
-          >
-           
-          </div>
+        <h1 className="heroTitle">Make AI work in your company.</h1>
+        <p style={{ margin: "18px 0 0", fontSize: 19, color: "var(--muted)", maxWidth: "52ch" }}>
+          We help teams use AI effectively, and run language models on infrastructure they control.
+        </p>
+        <div style={{ marginTop: 28, display: "flex", gap: 12, flexWrap: "wrap" }}>
+          <Link href="/work" className="btn btnSolid">
+            Work with us
+          </Link>
+          <Link href="/blog" className="btn btnGhost">
+            Read the blog
+          </Link>
         </div>
       </div>
     </section>

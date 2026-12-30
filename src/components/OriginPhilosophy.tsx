@@ -5,71 +5,60 @@ export default function OriginPhilosophy() {
     <section className="section">
       <div className="container" style={{ maxWidth: 900 }}>
         <div style={{ paddingTop: 10 }}>
-          <div className="kicker">Origin &amp; Philosophy</div>
+          <h1 className="pageTitle">Origin &amp; Philosophy</h1>
 
           <div style={{ height: 18 }} />
 
-          <h2 className="h2">Neden Out of Scope?</h2>
+          <h2 className="h2">Why Out of Scope?</h2>
           <p className="p">
-            Out of Scope AI Labs (OOS); yapay zeka odaklı ürünlerin geliştirilmesi ve iş süreçlerine entegrasyonunda, 
-            teorik bilgiyi üretim standartlarında ölçeklenebilir sistemlere dönüştürmek amacıyla kuruldu.
+            Out of Scope AI Labs (OOS) was founded to turn theory into scalable, production-grade systems,
+            both when building AI products and when bringing AI into existing business processes.
           </p>
           <p className="p">
-            İsmimiz, standart yaklaşımların dışına çıkma ve karmaşık problemleri alışılmışın
-            ötesinde bir akıl yürütme ile çözme vizyonumuzdan geliyor.
+            The name comes from how we want to work: stepping outside standard approaches and reasoning
+            about hard problems in ways people don&apos;t expect.
           </p>
 
           <div style={{ height: 22 }} />
 
           <h2 className="h2">Intelligence Beyond Boundaries</h2>
           <p className="p">
-            Bizim için zeka, sadece bir modelin tahmin başarısı değil, bir sistemin otonom
-            karar verme kapasitesidir.
+            For us, intelligence is a system&apos;s capacity to make decisions on its own. How well a single
+            model predicts is only one part of that.
           </p>
 
           <ul className="bullets">
             <li>
-              <span className="bTitle">Analitik yaklaşım.</span>{" "}
-              Popüler olanı değil, probleme en uygun mimariyi bilimsel verilerle seçiyoruz.
+              <span className="bTitle">Analytical approach.</span>{" "}
+              We use evidence to pick the architecture that fits the problem, whether or not it is popular.
             </li>
             <li>
-              <span className="bTitle">Sistem bütünlüğü.</span>{" "}
-              AI modellerini tekil bir araç değil, işletmenizin ana omurgası olarak kurguluyoruz.
+              <span className="bTitle">Whole systems.</span>{" "}
+              We design AI models as part of the backbone of your business, not as separate tools.
             </li>
             <li>
               <span className="bTitle">Vibe &amp; Precision.</span>{" "}
-              Yeni nesil “vibe coding” araçlarıyla çeviklik kazanırken, mühendislik disipliniyle
-              hassasiyeti sağlıyoruz.
+              New vibe coding tools make us fast. Engineering discipline keeps us precise.
             </li>
           </ul>
 
           <div style={{ height: 22 }} />
 
-          <h2 className="h2">Kurucu &amp; Baş Araştırmacı</h2>
+          <h2 className="h2">Founder &amp; Lead Researcher</h2>
           <p className="p">
-            Out of Scope, akademik titizliğin ve bağımsız bir
-            laboratuvarın esnekliğiyle buluştuğu bir merkezdir.
+            Out of Scope combines academic rigor with the flexibility of an independent lab.
           </p>
 
           <div className="signature">
             <div className="sigName"> Dr. Yunus Can Bilge </div>
-            <div className="sigRole">Kurucu &amp; Baş Araştırmacı</div>
-            <div className="sigText">
-              
-            </div>
+            <div className="sigRole">Founder &amp; Lead Researcher</div>
           </div>
 
-          <div className="pt-12 mt-16 border-t border-slate-100">
- 
-  <div className="mt-8">
-    <a 
-      href="mailto:hello@outofscope.ai" 
-      className="text-[#7c3aed] font-bold text-lg border-b-2 border-[#7c3aed]/20 hover:border-[#7c3aed] transition-all pb-1"
-    >
-      hello@outofscope.ai
-    </a>
-  </div>
-</div>
+          <p style={{ margin: "24px 0 0" }}>
+            <a href="mailto:hello@outofscope.ai" className="btn btnSolid">
+              Email us
+            </a>
+          </p>
 
           <div style={{ height: 34 }} />
 
