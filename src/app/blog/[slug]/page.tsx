@@ -1,62 +1,53 @@
-export const dynamic = "force-dynamic";
-export const revalidate = 0;
-
-import fs from "fs";
-import path from "path";
-import matter from "gray-matter";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
-
 import Tweet from "@/components/Tweet";
+import Feedback from "@/components/Feedback";
+import Header from "@/components/Header";
+import { formatDate } from "@/lib/formatDate";
+import { getPost, getPosts } from "@/lib/posts";
 
-export const runtime = "nodejs";
+export const dynamicParams = false;
 
-const CONTENT_PATH = path.join(process.cwd(), "content", "blog");
-
-export async function generateStaticParams() {
-  if (!fs.existsSync(CONTENT_PATH)) return [];
-  return fs
-    .readdirSync(CONTENT_PATH)
-    .filter((f) => f.endsWith(".mdx"))
-    .map((f) => ({ slug: f.replace(/\.mdx$/, "") }));
+export function generateStaticParams() {
+  return getPosts().map((p) => ({ slug: p.slug }));
 }
 
 type Props = { params: Promise<{ slug: string }> };
 
-function getPost(slug: string) {
-  const filePath = path.join(CONTENT_PATH, `${slug}.mdx`);
-  if (!fs.existsSync(filePath)) return null;
-
-  const raw = fs.readFileSync(filePath, "utf8");
-  const { content, data } = matter(raw);
-
-  if (data?.published === false) return null;
-
+// Gives each post its own title, text and link when it is shared on LinkedIn or X.
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const post = getPost((await params).slug);
+  if (!post) return {};
+  const { title, description, date, slug } = post;
+  const url = `/blog/${slug}`;
   return {
-    content,
-    frontmatter: {
-      title: String(data?.title ?? slug),
-      description: String(data?.description ?? ""),
-    },
+    title,
+    description,
+    alternates: { canonical: url },
+    openGraph: { type: "article", url, siteName: "Out of Scope AI Labs", title, description, publishedTime: date },
+    twitter: { card: "summary_large_image", title, description },
   };
 }
 
 export default async function BlogPost({ params }: Props) {
-  const { slug } = await params;
-  const post = getPost(decodeURIComponent(slug));
-
+  const post = getPost((await params).slug);
   if (!post) notFound();
 
   return (
-    <article className="container prose" style={{ paddingTop: 28, paddingBottom: 56 }}>
-      <h1 style={{ marginBottom: 8 }}>{post.frontmatter.title}</h1>
-      {post.frontmatter.description ? (
-        <p style={{ marginTop: 0, color: "var(--muted)" }}>{post.frontmatter.description}</p>
-      ) : null}
-
-      <div style={{ height: 20 }} />
-
-      <MDXRemote source={post.content} components={{ Tweet }} />
-    </article>
+    <>
+      <Header />
+      <main>
+        <article className="wrap prose">
+          <h1>{post.title}</h1>
+          <p className="standfirst">{post.description}</p>
+          <p className="byline">
+            By Out of Scope AI Labs, <time dateTime={post.date}>{formatDate(post.date)}</time>
+          </p>
+          <MDXRemote source={post.content} components={{ Tweet }} />
+          <Feedback slug={post.slug} title={post.title} />
+        </article>
+      </main>
+    </>
   );
 }

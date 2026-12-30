@@ -3,12 +3,14 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   reactCompiler: true,
 
-  // production'da fs ile okunan MDX içeriklerini deploy paketine dahil et
-  outputFileTracingIncludes: {
-    "/blog/[slug]": ["./content/blog/**/*"],
-    "/blog": ["./content/blog/**/*"],
-    "/rss.xml": ["./content/blog/**/*"],
-    "/sitemap.xml": ["./content/blog/**/*"],
+  // Keep links to old addresses working.
+  async redirects() {
+    return [
+      { source: "/blog/vibe-coding-giris", destination: "/blog/what-is-vibe-coding", permanent: true },
+      { source: "/origin", destination: "/about", permanent: true },
+      // The homepage lists every post.
+      { source: "/blog", destination: "/", permanent: false },
+    ];
   },
 };
 

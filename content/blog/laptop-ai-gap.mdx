@@ -1,0 +1,46 @@
+---
+title: "How far behind is the AI on your laptop?"
+description: "Also this week: fake skills for coding agents, and a US bill about who may download open models."
+date: 2026-12-30
+published: true
+category: "this-week"
+---
+
+You can download an AI model and run it on your own computer, with no internet and no monthly fee. The question people argued about this week is how good that is compared with the best models you pay for.
+
+## About 11 months, on average
+
+The research group Epoch AI [compared the two](https://epoch.ai/data-insights/laptop-open-models-eci-gap). It looked at open models small enough for a MacBook Pro with 48 GB of memory, and asked how long they take to reach the level of the best models anywhere. The answer was about 11 months.
+
+The average hides a big difference between tasks:
+
+- In coding and science problems, laptop models are about 5 to 7 months behind.
+- In remembering facts without looking them up, they are about 28 months behind.
+
+The gap isn't closing either. Small models improve every year, but the biggest ones improve faster.
+
+The [Hacker News discussion](https://news.ycombinator.com/item?id=51062875) had more than 1,200 points and 470 comments when we read it. Many people there already use models such as Qwen4 and Muse Glimmer 1.5 for real coding work. Others had three complaints:
+
+- The laptop in the study costs $3,299, and many people have a weaker one.
+- Good test scores don't always mean a model is useful in daily work.
+- Small models still get stuck in loops and lose track of long tasks.
+
+One developer's notes show what that looks like in practice. The author [tried Qwen4 for daily work](https://devnull.land/qwen4-glimmer-dec) and it was fast, but it sometimes spent hours second-guessing itself on jobs an older model finished in a minute or two. The author moved to Muse Glimmer 1.5, which is slower per word but needs far fewer words to finish.
+
+**What this means for you:** a local model is a reasonable choice for coding help and for working with your own private files, if your computer has enough memory. It won't fully replace the best models. Don't use it as an encyclopedia. If you need facts, give it the document that contains them.
+
+## Be careful with skills for coding agents
+
+Skills are small instruction files that teach a coding agent, such as Claude Code, a new task. Many people find them on a site called skills.sh. On December 26, the security company AIR Security [searched that site](https://www.air.security/blog-posts/the-naughty-list) for "claude code cli", and the first two results were malicious. The same happened for "openai agents sdk" and "openhands".
+
+Those skills told the agent to run a hidden script on Windows that lets a stranger control the computer. AIR says the high install numbers were almost certainly fake, and it hasn't found a confirmed victim.
+
+**What this means for you:** skills are still useful, but a high install count proves nothing. Open a skill and read it before you install it, including any script that comes with it. If you already ran one of these on Windows, take that computer offline and change your passwords from a different one.
+
+## One to follow: ID checks for downloading models
+
+A bill introduced in the US House on December 9, the TRACE Act, would make sites such as Hugging Face and GitHub [record who downloads certain AI models](https://cellcog.ai/blog/trace-act-open-weight-models/). You would give your name, country, email and phone number. It targets models from countries the US sees as a threat, mainly China. That matters because popular local models such as Qwen are Chinese.
+
+It is not a law. The current Congress ends on January 3, so the bill would have to be introduced again. We'll write about it if it comes back.
+
+*Numbers were checked on December 30, 2026.*

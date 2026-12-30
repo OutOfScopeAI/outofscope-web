@@ -1,38 +1,28 @@
-import Hero from "@/components/Hero";
-import HomeBlogPreview from "@/components/HomeBlogPreview";
+import type { Metadata } from "next";
+import Image from "next/image";
+import Header from "@/components/Header";
+import PostList from "@/components/PostList";
+import { getPosts } from "@/lib/posts";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function HomePage() {
   return (
     <>
-      <Hero />
-      <HomeBlogPreview limit={3} />
-
-      {/* signature line (minimal) */}
-      <section className="section">
-  <div className="container" style={{ maxWidth: 900 }}>
-    <div
-      style={{
-        padding: "12px 0",
-        borderTop: "1px solid var(--border)",
-        borderBottom: "1px solid var(--border)",
-        display: "flex",
-        alignItems: "baseline",
-        justifyContent: "space-between",
-        gap: 14,
-        flexWrap: "wrap",
-      }}
-    >
-      <div style={{ display: "flex", alignItems: "baseline", gap: 10, flexWrap: "wrap" }}>
-        <span style={{ fontWeight: 900, letterSpacing: "-0.02em" }}>
-          Haftalık Yapay Zekâ Bülteni
-        </span>
-        <span style={{ color: "var(--muted)", fontSize: 14 }}>
-          Yakında Yayında.
-        </span>
+      <Header />
+      <div className="masthead">
+        <div className="wrap">
+          <h1>
+            AI, tried
+            <br />
+            and explained.
+          </h1>
+          <Image src="/oos-logo.svg" alt="Out of Scope AI Labs logo" width={370} height={365} priority unoptimized />
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+      <main className="wrap">
+        <PostList posts={getPosts()} />
+      </main>
     </>
   );
 }

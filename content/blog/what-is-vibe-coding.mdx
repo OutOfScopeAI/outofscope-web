@@ -1,0 +1,45 @@
+---
+title: "What vibe coding means, and what it doesn't"
+description: "The word now gets used for any code written with AI. The original idea was narrower."
+date: 2026-02-07
+published: true
+category: "field-notes"
+---
+
+Andrej Karpathy came up with the term in [a post on X](https://x.com/karpathy/status/1886192184808149383) in February 2025. You tell an AI tool what you want, run what it gives you, paste back the errors, and "forget that the code even exists". He said it was fine for throwaway weekend projects.
+
+Since then the word has spread to almost any programming done with AI. Those are two different ways of working, and mixing them up causes trouble.
+
+## Two ways to work with the same tools
+
+In vibe coding, you judge the result by using it. If the app does what you wanted, you're done. You don't read the code.
+
+In the other way, the AI may still write most of the code, but you read it, test it and care how it is built. Martin Fowler calls this [agentic engineering](https://www.martinfowler.com/bliki/VibeCoding.html). Simon Willison made [the same distinction](https://simonwillison.net/2025/Mar/19/vibe-coding/) a few weeks after Karpathy's post.
+
+Cursor, Claude Code and Aider can all be used either way. The difference is whether you look.
+
+## Is it a new layer on top of programming languages?
+
+People stopped writing machine code because assembly was easier, and then mostly stopped writing assembly because languages like C were easier still. Describing a program in plain English looks like the next step. You say "make a scheduling app with a simple calendar view" and the tool writes the Python or JavaScript.
+
+The comparison works up to a point. A compiler follows fixed rules, so you can trust it without reading the machine code it produces. A language model guesses what you meant. Ask twice and you can get two different programs, and either one can be wrong in a way that still runs.
+
+So experience still matters. Somebody has to notice that the app stores passwords in plain text, or that the fix for one bug broke something else.
+
+## When not reading the code is fine
+
+It is fine for a prototype, a script you will run once, or a small tool that only you use. If it breaks, you lose an afternoon.
+
+Read the code, or have someone read it, when the program:
+
+- handles other people's data, passwords or money
+- will be used by people who can't fix it themselves
+- has to be changed and maintained for years
+
+If you started by vibe coding and the project grew into one of these, stop and review it before you add anything else.
+
+## Further reading
+
+- Nicholas C. Zakas, [From Coder to Orchestrator](https://humanwhocodes.com/blog/2026/01/coder-orchestrator-future-software-engineering), on how the developer's job changed between 2024 and 2026
+
+*Rewritten on December 30, 2026. The first version, published in Turkish, used the term too broadly.*
