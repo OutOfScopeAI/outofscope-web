@@ -1,0 +1,53 @@
+{
+  "trial": true,
+  "questions": 5,
+  "models": {
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "baseline": {
+        "answers": 5,
+        "unclear": 1
+      },
+      "expert": {
+        "answers": 5,
+        "unclear": 1
+      },
+      "load_seconds": 2.11,
+      "warm_up_seconds": 5.06,
+      "size_bytes": 3175004241,
+      "size_in_graphics_memory_bytes": 3175004241,
+      "context": 4096,
+      "seconds_per_answer": {
+        "mean": 0.1397,
+        "min": 0.0532,
+        "max": 0.2243
+      },
+      "projected_full_minutes_without_load": 10.1
+    },
+    "granite4.1:8b": {
+      "baseline": {
+        "answers": 5,
+        "unclear": 1
+      },
+      "expert": {
+        "answers": 5,
+        "unclear": 1
+      },
+      "load_seconds": 2.43,
+      "warm_up_seconds": 0.12,
+      "size_bytes": 5892242144,
+      "size_in_graphics_memory_bytes": 5892242144,
+      "context": 4096,
+      "seconds_per_answer": {
+        "mean": 0.2626,
+        "min": 0.071,
+        "max": 0.4039
+      },
+      "projected_full_minutes_without_load": 18.9
+    }
+  },
+  "mean_prompt_characters": {
+    "trial": 414,
+    "full": 536
+  },
+  "projected_full_minutes_with_load": 29.1
+}

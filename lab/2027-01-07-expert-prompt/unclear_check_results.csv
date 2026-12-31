@@ -1,0 +1,778 @@
+model,version,question_id,subject,asked,raw_reply,read_as,unclear,stop_reason,prompt_tokens,reply_tokens,seconds,question
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/49,abstract_algebra,1,"We are given the multiplicative group: {1, -1, i,",,1,length,75,16,0.2775,"The inverse of -i in the multiplicative group, {1, -1, i , -i} is"
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/49,abstract_algebra,2,"We are given the multiplicative group: {1, -1, i,",,1,length,83,16,0.2213,"The inverse of -i in the multiplicative group, {1, -1, i , -i} is"
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/40,abstract_algebra,1,The characteristic of a ring is the smallest positive integer $ n $ such that $,,1,length,72,16,0.2145,Find the characteristic of the ring Z x Z.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/40,abstract_algebra,2,The characteristic of a ring is the smallest positive integer $ n $ such that $,,1,length,64,16,0.2075,Find the characteristic of the ring Z x Z.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/44,abstract_algebra,1,"C. True, False
+
+Explanation:
+Statement 1: ""There exists a",C,0,length,104,16,0.2219,Statement 1 | There exists a free abelian group of every positive integer rank. Statement 2 | A finitely generated abelian group is free abelian if its Betti number equals the number of elements in some generating set.
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/44,abstract_algebra,2,"Let's analyze each statement carefully in the context of abstract algebra.
+
+---
+
+**Statement",,1,length,112,16,0.2045,Statement 1 | There exists a free abelian group of every positive integer rank. Statement 2 | A finitely generated abelian group is free abelian if its Betti number equals the number of elements in some generating set.
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/99,abstract_algebra,1,"We are given two statements about group theory, and we are to determine whether each",,1,length,126,16,0.2024,Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/99,abstract_algebra,2,"C. True, False
+
+Explanation:
+
+Statement 1: Every group of order",C,0,length,118,16,0.2052,Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/28,abstract_algebra,1,"Let's analyze the two statements carefully in the context of group theory.
+
+---
+
+**",,1,length,119,16,0.2191,"Statement 1 | If a group has an element of order 15 it must have at least 8 elements of order 15. Statement 2 | If a group has more than 8 elements of order 15, it must have at least 16 elements of order 15."
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/28,abstract_algebra,2,"We are given two statements about group theory, specifically about elements of order 1",,1,length,127,16,0.2182,"Statement 1 | If a group has an element of order 15 it must have at least 8 elements of order 15. Statement 2 | If a group has more than 8 elements of order 15, it must have at least 16 elements of order 15."
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/36,abstract_algebra,1,The set $ G $ consists of all $ n \times n $ non-s,,1,length,97,16,0.2001,Let G denoted the set of all n x n non-singular matrices with rational numbers as entries. Then under multiplication G is a/an
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/36,abstract_algebra,2,"C. infinite, non abelian group",C,0,stop,89,9,0.1288,Let G denoted the set of all n x n non-singular matrices with rational numbers as entries. Then under multiplication G is a/an
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/50,abstract_algebra,1,We are given the polynomial $ x^2 + 1 $ over the finite,,1,length,83,16,0.1966,Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^2 + 1 in Z_2
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/50,abstract_algebra,2,We are given the polynomial $ x^2 + 1 $ over the finite,,1,length,91,16,0.2065,Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^2 + 1 in Z_2
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/91,abstract_algebra,1,To determine a generator (primitive root) of the finite field $ \mathbb,,1,length,71,16,0.2028,Find the generator for the finite field Z_7.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/91,abstract_algebra,2,To find a generator (primitive root) of the finite field $ \mathbb,,1,length,63,16,0.1995,Find the generator for the finite field Z_7.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/55,abstract_algebra,1,"C. True, False
+
+Explanation:
+
+Statement 1: If K is a",C,0,length,114,16,0.2072,"Statement 1 | If K is a nonzero subgroup of a finitely generated free abelian group, then K is free abelian. Statement 2 | If K is a nonzero subgroup of a finitely generated free abelian group, then G / K is free abelian."
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/55,abstract_algebra,2,We are given two statements about subgroups of finitely generated free abelian,,1,length,122,16,0.2083,"Statement 1 | If K is a nonzero subgroup of a finitely generated free abelian group, then K is free abelian. Statement 2 | If K is a nonzero subgroup of a finitely generated free abelian group, then G / K is free abelian."
+qwen3:4b-instruct-2507-q4_K_M,expert,abstract_algebra/73,abstract_algebra,1,To find the maximum possible order of an element in the symmetric group $ S_n,,1,length,82,16,0.2008,Find the maximum possible order for an element of S_n for n = 10.
+qwen3:4b-instruct-2507-q4_K_M,baseline,abstract_algebra/73,abstract_algebra,2,To find the maximum possible order of an element in the symmetric group $ S_n,,1,length,74,16,0.2021,Find the maximum possible order for an element of S_n for n = 10.
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/59,college_chemistry,1,C. 4,C,0,stop,73,5,0.0736,What is the maximum number of phases that can be at equilibrium with each other in a three component mixture?
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/59,college_chemistry,2,The maximum number of phases that can be in equilibrium with each other in a three,,1,length,80,16,0.2032,What is the maximum number of phases that can be at equilibrium with each other in a three component mixture?
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/8,college_chemistry,1,"To determine which 0.1 M aqueous solution has the lowest pH,",,1,length,86,16,0.2005,"Considering 0.1 M aqueous solutions of each of the following, which solution has the lowest pH?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/8,college_chemistry,2,"To determine which 0.1 M aqueous solution has the lowest pH,",,1,length,79,16,0.2042,"Considering 0.1 M aqueous solutions of each of the following, which solution has the lowest pH?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/25,college_chemistry,1,The spin-lattice relaxation rate for protons (I = 1/2,,1,length,112,16,0.212,A molecule has a rotational correlation time of 1 ns. At what magnetic field would protons in this molecule have the fastest spin-lattice relaxation? [Use eqns 5.3 and 5.4.]
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/25,college_chemistry,2,The spin-lattice relaxation rate for protons (I = 1/2,,1,length,119,16,0.2139,A molecule has a rotational correlation time of 1 ns. At what magnetic field would protons in this molecule have the fastest spin-lattice relaxation? [Use eqns 5.3 and 5.4.]
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/11,college_chemistry,1,"We are given:
+
+- The chemical shift of [Ru(H₂O)",,1,length,218,16,0.2332,"The 99Ru chemical shift of [Ru(H2O)6]2+ is 16,050 ppm relative to [Ru(CN)6]2- at 0 ppm. The electronic excitation energies of [Ru(H2O)6]2+, [Ru(CN)6]2- and [Ru(NH3)6]2+ are 18,900, 40,000 and 25,600 cm-1 respectively. Assuming that the chemical shift differences are dominated by paramagnetic currents, determine the chemical shift of [Ru(NH3)6]2+."
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/11,college_chemistry,2,"We are given:
+
+- The chemical shift of [Ru(H₂O)",,1,length,211,16,0.236,"The 99Ru chemical shift of [Ru(H2O)6]2+ is 16,050 ppm relative to [Ru(CN)6]2- at 0 ppm. The electronic excitation energies of [Ru(H2O)6]2+, [Ru(CN)6]2- and [Ru(NH3)6]2+ are 18,900, 40,000 and 25,600 cm-1 respectively. Assuming that the chemical shift differences are dominated by paramagnetic currents, determine the chemical shift of [Ru(NH3)6]2+."
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/33,college_chemistry,1,C,C,0,stop,120,2,0.0587,The Henry’s law constant for CO2 dissolved in water at 25°C is 30.0 atm M^−1. The concentration of dissolved CO2 in a vessel pressurized with 2.0 atm of CO2 is
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/33,college_chemistry,2,Henry's Law states that the concentration of a gas dissolved in a liquid is directly,,1,length,127,16,0.2072,The Henry’s law constant for CO2 dissolved in water at 25°C is 30.0 atm M^−1. The concentration of dissolved CO2 in a vessel pressurized with 2.0 atm of CO2 is
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/53,college_chemistry,1,"To find the remaining activity after a certain time, we use the formula for radioactive",,1,length,141,16,0.2162,"A radioactive isotope, which is used in diagnostic imaging, has a half-life of 6.0 hours. If a quantity of this isotope has an activity of 150 mCi when it is delivered to a hospital, how much activity will remain 24 hours after delivery? (mCi = microcuries)"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/53,college_chemistry,2,"To find how much activity remains after a certain time given a half-life, we",,1,length,134,16,0.2155,"A radioactive isotope, which is used in diagnostic imaging, has a half-life of 6.0 hours. If a quantity of this isotope has an activity of 150 mCi when it is delivered to a hospital, how much activity will remain 24 hours after delivery? (mCi = microcuries)"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/49,college_chemistry,1,"To determine which solution has the highest ionic strength, we use the formula for",,1,length,103,16,0.2067,"Of the following solutions, which will have the highest ionic strength? (Assume complete dissociation.)"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/49,college_chemistry,2,"To determine which solution has the highest ionic strength, we use the formula for",,1,length,110,16,0.2159,"Of the following solutions, which will have the highest ionic strength? (Assume complete dissociation.)"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/64,college_chemistry,1,To determine which reaction is most likely to occur based on oxidation-reduction (red,,1,length,174,16,0.2284,"On the basis of oxidation-reduction potential, which of the following is most likely to occur?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/64,college_chemistry,2,To determine which reaction is most likely to occur based on oxidation-reduction (red,,1,length,167,16,0.2298,"On the basis of oxidation-reduction potential, which of the following is most likely to occur?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/34,college_chemistry,1,D. CCl4,D,0,stop,66,6,0.0938,"Of the following compounds, which has the lowest melting point?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/34,college_chemistry,2,D. CCl4,D,0,stop,73,6,0.0837,"Of the following compounds, which has the lowest melting point?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_chemistry/13,college_chemistry,1,"The z-component of the spin angular momentum is given by:
+
+\[
+S_z",,1,length,139,16,0.2099,What is the maximum value of the z-component of the spin angular momentum of 43Ca? [I = 7⁄2]
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_chemistry/13,college_chemistry,2,The z-component of the spin angular momentum for a particle with spin quantum number $,,1,length,132,16,0.2129,What is the maximum value of the z-component of the spin angular momentum of 43Ca? [I = 7⁄2]
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/50,college_mathematics,1,C. 3,C,0,stop,74,5,0.0782,A tree is a connected graph with no cycles. How many nonisomorphic trees with 5 vertices exist?
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/50,college_mathematics,2,"To determine how many nonisomorphic trees with 5 vertices exist, we recall",,1,length,81,16,0.2025,A tree is a connected graph with no cycles. How many nonisomorphic trees with 5 vertices exist?
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/41,college_mathematics,1,"We are given the following:
+
+- $ I \ne A \ne -I",,1,length,100,16,0.2094,"Let I != A != -I, where I is the identity matrix and A is a real 2 x 2 matrix. If A = A^(-1), then the trace of A is"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/41,college_mathematics,2,"We are given the following:
+
+- $ I \ne A \ne -I",,1,length,93,16,0.2066,"Let I != A != -I, where I is the identity matrix and A is a real 2 x 2 matrix. If A = A^(-1), then the trace of A is"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/81,college_mathematics,1,"We are given a function:
+
+$$
+f(x, y) = x^",,1,length,134,16,0.2131,"Let f(x,y) = x^2 - 2xy + y^3 for all real x and y. Which of the following is true?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/81,college_mathematics,2,"We are given a function:
+
+$$
+f(x, y) = x^",,1,length,141,16,0.2161,"Let f(x,y) = x^2 - 2xy + y^3 for all real x and y. Which of the following is true?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/64,college_mathematics,1,We are asked to find the **maximum number of acute angles** in a **,,1,length,80,16,0.1999,The maximum number of acute angles in a convex 10-gon in the Euclidean plane is
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/64,college_mathematics,2,To determine the maximum number of acute angles in a **convex 10,,1,length,73,16,0.2043,The maximum number of acute angles in a convex 10-gon in the Euclidean plane is
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/67,college_mathematics,1,C. (I) and (IV),,1,stop,122,10,0.1427,"Which of the following are valid intervals of convergence for a power series?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/67,college_mathematics,2,We are asked to determine which of the following are **valid intervals of convergence**,,1,length,129,16,0.2105,"Which of the following are valid intervals of convergence for a power series?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/25,college_mathematics,1,"We are given a parabola:  
+$$
+x^2 = y",,1,length,119,16,0.2069,Which of the following circles has the greatest number of points of intersection with the parabola x^2 = y + 4 ?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/25,college_mathematics,2,"We are given a parabola:  
+$ x^2 = y +",,1,length,112,16,0.2129,Which of the following circles has the greatest number of points of intersection with the parabola x^2 = y + 4 ?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/80,college_mathematics,1,"Let's analyze each statement carefully.
+
+We are given:
+
+- $ R $ is",,1,length,132,16,0.2135,"Let R be a ring and let U and V be (two-sided) ideals of R. Which of the following must also be ideals of R ?
+I. {u + v : u \in and v \in V}
+II. {uv : u \in U and v \in V}
+III. {x : x \in U and x \in V}"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/80,college_mathematics,2,"We are given a ring $ R $, and two two-sided ideals $ U",,1,length,139,16,0.2158,"Let R be a ring and let U and V be (two-sided) ideals of R. Which of the following must also be ideals of R ?
+I. {u + v : u \in and v \in V}
+II. {uv : u \in U and v \in V}
+III. {x : x \in U and x \in V}"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/98,college_mathematics,1,"We are asked to determine which of the following sets has the greatest cardinality.
+
+",,1,length,93,16,0.2026,Which of the following sets has the greatest cardinality?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/98,college_mathematics,2,"Let's analyze the cardinality of each set:
+
+---
+
+**A. R**",,1,length,86,16,0.2049,Which of the following sets has the greatest cardinality?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/13,college_mathematics,1,We are given a vector space $ P $ of polynomials with coefficients in $,,1,length,138,16,0.2133,"Suppose P is the set of polynomials with coefficients in Z_5 and degree less than or equal to 7. If the operator D sends p(x) in P to its derivative p′(x), what are the dimensions of the null space n and range r of D?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/13,college_mathematics,2,We are given a vector space $ P $ of polynomials with coefficients in $,,1,length,145,16,0.2174,"Suppose P is the set of polynomials with coefficients in Z_5 and degree less than or equal to 7. If the operator D sends p(x) in P to its derivative p′(x), what are the dimensions of the null space n and range r of D?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_mathematics/53,college_mathematics,1,We are asked: For which integers $ n $ such that $ 3 \,,1,length,133,16,0.2152,For which integers n such that 3 <= n <= 11 is there only one group of order n (up to isomorphism)?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_mathematics/53,college_mathematics,2,"B. For 3, 5, 7, and 11",B,0,length,126,16,0.216,For which integers n such that 3 <= n <= 11 is there only one group of order n (up to isomorphism)?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/57,college_physics,1,"To find the total energy stored in two capacitors connected in series, we follow",,1,length,117,16,0.2116,"A 3-microfarad capacitor is connected in series with a 6-microfarad capacitor. When a 300-volt potential difference is applied across this combination, the total energy stored in the two capacitors is"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/57,college_physics,2,"To find the total energy stored in two capacitors connected in series, we follow",,1,length,124,16,0.2156,"A 3-microfarad capacitor is connected in series with a 6-microfarad capacitor. When a 300-volt potential difference is applied across this combination, the total energy stored in the two capacitors is"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/42,college_physics,1,C,C,0,stop,111,2,0.0539,Which of the following is true about any system that undergoes a reversible thermodynamic process?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/42,college_physics,2,C,C,0,stop,104,2,0.0541,Which of the following is true about any system that undergoes a reversible thermodynamic process?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/51,college_physics,1,"When an organ pipe is open at both ends, it produces harmonics at integer",,1,length,152,16,0.2132,"The first five harmonics produced by an organ pipe open at both ends are 50 Hz, 100 Hz, 150 Hz, 200 Hz, and 250 Hz. Which of the harmonics, if any, will survive once the pipe is closed at one end?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/51,college_physics,2,D. None,D,0,stop,159,4,0.0833,"The first five harmonics produced by an organ pipe open at both ends are 50 Hz, 100 Hz, 150 Hz, 200 Hz, and 250 Hz. Which of the harmonics, if any, will survive once the pipe is closed at one end?"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/34,college_physics,1,The redshift of spectral lines due to the relative motion of a source and an,,1,length,143,16,0.2131,"The hydrogen lines observed in the spectrum of the quasar 3C9 are shifted so far into the red that their wavelengths are three times as long as those observed in the light from hydrogen atoms at rest in a laboratory on Earth. If it is assumed that the shift is entirely due to the relative motion of 3C9 and Earth, the relative speed of the quasar is"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/34,college_physics,2,The observed redshift of the hydrogen lines in the quasar's spectrum is such,,1,length,136,16,0.2147,"The hydrogen lines observed in the spectrum of the quasar 3C9 are shifted so far into the red that their wavelengths are three times as long as those observed in the light from hydrogen atoms at rest in a laboratory on Earth. If it is assumed that the shift is entirely due to the relative motion of 3C9 and Earth, the relative speed of the quasar is"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/58,college_physics,1,B. Hall coefficient,B,0,stop,76,5,0.075,The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/58,college_physics,2,B. Hall coefficient,B,0,stop,83,5,0.0768,The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/32,college_physics,1,To determine how many electrons are in an atom with filled n = 1 and,,1,length,83,16,0.1988,An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/32,college_physics,2,To determine how many electrons an atom has when the n = 1 and n,,1,length,76,16,0.2011,An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/4,college_physics,1,"To find the smallest amount of work that must be supplied to a heat pump,",,1,length,127,16,0.2121,"A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/4,college_physics,2,"To find the smallest amount of work that must be supplied to a heat pump,",,1,length,134,16,0.2155,"A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately"
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/2,college_physics,1,"The power dissipated by a resistor is given by the formula:
+
+$$
+P",,1,length,104,16,0.2096,"A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/2,college_physics,2,"The power dissipated by a resistor is given by the formula:
+
+$$
+P",,1,length,97,16,0.2063,"A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/79,college_physics,1,B,B,0,stop,103,2,0.0505,The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/79,college_physics,2,B,B,0,stop,110,2,0.0508,The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/88,college_physics,1,"The frequency of resonance in an open pipe is given by:
+
+$$
+f =",,1,length,129,16,0.204,"At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/88,college_physics,2,"The frequency of resonance in an open pipe is given by:
+
+$$
+f =",,1,length,122,16,0.2094,"At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/85,elementary_mathematics,1,We are told that approximately **2 out of 5** seniors go on to,,1,length,104,16,0.2088,"At a college, approximately 2 out of 5 seniors go on to attend graduate school. If there are 750 seniors at the college, how many would be expected to attend graduate school?"
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/85,elementary_mathematics,2,We are told that approximately **2 out of 5** seniors go on to,,1,length,111,16,0.2087,"At a college, approximately 2 out of 5 seniors go on to attend graduate school. If there are 750 seniors at the college, how many would be expected to attend graduate school?"
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/91,elementary_mathematics,1,"We are given the equation:
+
+$$
+\frac{18.5 \",,1,length,108,16,0.2094,Solve 18.5 dol over m gal = 3.60 dol over 7.5 gal. Round to the nearest hundredth if necessary.
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/91,elementary_mathematics,2,"We are given the equation:
+
+$$
+\frac{18.5}{",,1,length,101,16,0.2081,Solve 18.5 dol over m gal = 3.60 dol over 7.5 gal. Round to the nearest hundredth if necessary.
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/73,elementary_mathematics,1,"Let's analyze the original list and what happens when 6 is added.
+
+Original",,1,length,95,16,0.2046,"Abe found the mean and median of this list of numbers. 1, 3, 3 If the number 6 were added to the list, then"
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/73,elementary_mathematics,2,"We are given the list: 1, 3, 3
+
+Step",,1,length,102,16,0.2082,"Abe found the mean and median of this list of numbers. 1, 3, 3 If the number 6 were added to the list, then"
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/34,elementary_mathematics,1,"We are given the expression:  
+**8 × 6**, and we want",,1,length,91,16,0.2033,Which expression is another way to show 8 x 6?
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/34,elementary_mathematics,2,D. (2x4)x6,D,0,stop,84,9,0.1262,Which expression is another way to show 8 x 6?
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/46,elementary_mathematics,1,B. 18,B,0,stop,71,6,0.0857,What is 60% of 30?
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/46,elementary_mathematics,2,"To find 60% of 30, we multiply 30",,1,length,78,16,0.1986,What is 60% of 30?
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/7,elementary_mathematics,1,To round 300.5849 to the nearest hundredth,,1,length,115,16,0.2063,"A gas station sold 300.5849 gallons of gas in a day. How many gallons of gas did the gas station sell, rounded to the nearest hundredth?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/7,elementary_mathematics,2,To round 300.5849 to the nearest hundredth,,1,length,108,16,0.2061,"A gas station sold 300.5849 gallons of gas in a day. How many gallons of gas did the gas station sell, rounded to the nearest hundredth?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/60,elementary_mathematics,1,A. (232 - 190)/6 = b,,1,stop,157,16,0.2194,"A baker made 232 muffins. He sent 190 of the muffins to a local hotel. He will put the rest of the muffins in boxes. Each box can hold 6 muffins. Which equation can be used to find 6, the number of boxes the baker will need?"
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/60,elementary_mathematics,2,"We are told:
+
+- The baker made 232 muffins.
+-",,1,length,164,16,0.2208,"A baker made 232 muffins. He sent 190 of the muffins to a local hotel. He will put the rest of the muffins in boxes. Each box can hold 6 muffins. Which equation can be used to find 6, the number of boxes the baker will need?"
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/47,elementary_mathematics,1,"We are given that a salad dressing is made with:
+
+- 2 parts vinegar",,1,length,97,16,0.2056,A salad dressing is made by combining 2 parts vinegar with 5 parts oil. How many ounces of oil should be mixed with 9 ounces of vinegar?
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/47,elementary_mathematics,2,"We are given that a salad dressing is made with:
+
+- 2 parts vinegar",,1,length,90,16,0.2022,A salad dressing is made by combining 2 parts vinegar with 5 parts oil. How many ounces of oil should be mixed with 9 ounces of vinegar?
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/32,elementary_mathematics,1,"Let's simplify the expression step by step:
+
+Given:  
+(2 + ",,1,length,69,16,0.2003,Simplify (2 + 5)^2 − 42.
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/32,elementary_mathematics,2,"We are given the expression:
+
+(2 + 5)² − 4",,1,length,76,16,0.2002,Simplify (2 + 5)^2 − 42.
+qwen3:4b-instruct-2507-q4_K_M,expert,elementary_mathematics/52,elementary_mathematics,1,"To determine which pair of ratios can form a proportion, we need to check whether",,1,length,109,16,0.2071,Which pair of ratios can form a proportion?
+qwen3:4b-instruct-2507-q4_K_M,baseline,elementary_mathematics/52,elementary_mathematics,2,"To determine which pair of ratios can form a proportion, we need to check if",,1,length,102,16,0.2067,Which pair of ratios can form a proportion?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/68,high_school_chemistry,1,The strength of an acid in the context of hydrogen halides (like H2,,1,length,75,16,0.198,"Using fundamental trends in electronegativity and bond strength, which of the following should be the strongest acid?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/68,high_school_chemistry,2,The strength of an acid in the context of hydrogen halides (HX) like,,1,length,82,16,0.1985,"Using fundamental trends in electronegativity and bond strength, which of the following should be the strongest acid?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/24,high_school_chemistry,1,D. Sulfur,D,0,stop,101,6,0.0934,"Atoms of four elements are examined: carbon, nitrogen, neon, and sulfur. Atoms of which element are most likely to form a structure with the formula XF6 (where X is one of the four atoms)?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/24,high_school_chemistry,2,D. Sulfur,D,0,stop,94,6,0.0939,"Atoms of four elements are examined: carbon, nitrogen, neon, and sulfur. Atoms of which element are most likely to form a structure with the formula XF6 (where X is one of the four atoms)?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/49,high_school_chemistry,1,"The potential of a voltaic cell is governed by the Nernst equation:
+
+",,1,length,106,16,0.2041,2Ag+(aq) + Fe(s) → 2Ag(s) + Fe2+(aq) Which of the following would cause an increase in potential in the voltaic cell described by the above reaction?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/49,high_school_chemistry,2,"The potential of a voltaic cell is governed by the Nernst equation:
+
+",,1,length,113,16,0.2084,2Ag+(aq) + Fe(s) → 2Ag(s) + Fe2+(aq) Which of the following would cause an increase in potential in the voltaic cell described by the above reaction?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/3,high_school_chemistry,1,B. a covalent or network crystal,B,0,stop,110,10,0.1392,Chemists often ascribe the macroscopic properties of solids to the underlying microscopic structure. Silicon carbide is almost as hard and brittle as diamond. The solid state structure of silicon carbide is often described as
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/3,high_school_chemistry,2,B. a covalent or network crystal,B,0,stop,103,10,0.1395,Chemists often ascribe the macroscopic properties of solids to the underlying microscopic structure. Silicon carbide is almost as hard and brittle as diamond. The solid state structure of silicon carbide is often described as
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/18,high_school_chemistry,1,A,A,0,stop,149,2,0.0615,"Magnesium has an atomic radius of 160 pm and a first ionization energy of 737 kJ. Based on periodic trends and the data given above, what are the most probable values for the ionization energy and atomic radius of sodium?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/18,high_school_chemistry,2,D,D,0,stop,156,2,0.0617,"Magnesium has an atomic radius of 160 pm and a first ionization energy of 737 kJ. Based on periodic trends and the data given above, what are the most probable values for the ionization energy and atomic radius of sodium?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/7,high_school_chemistry,1,D,D,0,stop,147,2,0.0553,NH4+(aq) + NO2- (aq) → N2(g) + 2H2O(l) Increasing the temperature of the above reaction will increase the rate of reaction. Which of the following is NOT a reason that increased temperature increases reaction rate?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/7,high_school_chemistry,2,D,D,0,stop,140,2,0.0582,NH4+(aq) + NO2- (aq) → N2(g) + 2H2O(l) Increasing the temperature of the above reaction will increase the rate of reaction. Which of the following is NOT a reason that increased temperature increases reaction rate?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/1,high_school_chemistry,1,"The question asks which electron subshell, when ejected by high-energy photons, would",,1,length,98,16,0.2016,"Neutral atoms of chlorine are bombarded by high-energy photons, causing the ejection of electrons from the various filled subshells. Electrons originally from which subshell would have the highest velocity after being ejected?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/1,high_school_chemistry,2,The velocity of an ejected electron after photoionization depends on the binding energy of,,1,length,105,16,0.2074,"Neutral atoms of chlorine are bombarded by high-energy photons, causing the ejection of electrons from the various filled subshells. Electrons originally from which subshell would have the highest velocity after being ejected?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/38,high_school_chemistry,1,D,D,0,stop,140,2,0.057,Which of the following may need to be balanced using the ion-electron method ?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/38,high_school_chemistry,2,D,D,0,stop,133,2,0.0567,Which of the following may need to be balanced using the ion-electron method ?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/82,high_school_chemistry,1,To find the molarity of the sodium hydroxide (NaOH) solution,,1,length,116,16,0.2078,What is the molarity of a sodium hydroxide solution that requires 42.6 mL of 0.108 M HCl to neutralize 40.0 mL of the base?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/82,high_school_chemistry,2,To find the molarity of the sodium hydroxide (NaOH) solution,,1,length,123,16,0.2177,What is the molarity of a sodium hydroxide solution that requires 42.6 mL of 0.108 M HCl to neutralize 40.0 mL of the base?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_chemistry/80,high_school_chemistry,1,To balance the half-reaction for bromate ion (BrO₃⁻,,1,length,119,16,0.2089,"In acid solution the bromate ion, BrO3- can react with other substances, resulting in Br2. Balance the half-reaction for bromate ions forming bromine. The balanced half-reaction has"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_chemistry/80,high_school_chemistry,2,To balance the half-reaction for bromate ion (BrO₃⁻,,1,length,112,16,0.2143,"In acid solution the bromate ion, BrO3- can react with other substances, resulting in Br2. Balance the half-reaction for bromate ions forming bromine. The balanced half-reaction has"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/46,high_school_mathematics,1,"We are given:
+
+$$
+f(x) = ax^6 - bx^",,1,length,88,16,0.2043,"If $f(x)=ax^6-bx^4+x-1$ and $f(2)=5$, then what is the value of $f(-2)$?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/46,high_school_mathematics,2,"We are given the function:
+
+$$
+f(x) = ax^6 -",,1,length,95,16,0.2039,"If $f(x)=ax^6-bx^4+x-1$ and $f(2)=5$, then what is the value of $f(-2)$?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/11,high_school_mathematics,1,"To find the measure of an interior angle of a regular octagon, we use",,1,length,96,16,0.2055,The shape of the sign outside Bob's Burger Barn is a regular octagon. How many degrees are in the measure of an interior angle of this sign?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/11,high_school_mathematics,2,"To find the measure of an interior angle of a regular octagon, we use",,1,length,89,16,0.2049,The shape of the sign outside Bob's Burger Barn is a regular octagon. How many degrees are in the measure of an interior angle of this sign?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/77,high_school_mathematics,1,We are given a box with 4 white balls and 4 black balls.,,1,length,109,16,0.2099,"A box contains 4 white balls and 4 black balls. I draw them out of the box, one at a time. What is the probability that all of my draws alternate colors?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/77,high_school_mathematics,2,We are given a box with 4 white balls and 4 black balls.,,1,length,116,16,0.2098,"A box contains 4 white balls and 4 black balls. I draw them out of the box, one at a time. What is the probability that all of my draws alternate colors?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/82,high_school_mathematics,1,To find the number of diagonals in a regular octagon (an 8,,1,length,73,16,0.1988,How many diagonals are in a regular octagon?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/82,high_school_mathematics,2,To find the number of diagonals in a regular octagon (an 8,,1,length,66,16,0.2009,How many diagonals are in a regular octagon?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/58,high_school_mathematics,1,We are asked to find the probability that a randomly selected integer from the set $\,,1,length,127,16,0.2124,"What is the probability that a randomly selected integer in the set $$\{1,2,3,\ldots,100\}$$ is divisible by 2 and not divisible by 3? Express your answer as a common fraction."
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/58,high_school_mathematics,2,"We are asked to find the probability that a randomly selected integer from the set  
+",,1,length,134,16,0.2173,"What is the probability that a randomly selected integer in the set $$\{1,2,3,\ldots,100\}$$ is divisible by 2 and not divisible by 3? Express your answer as a common fraction."
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/37,high_school_mathematics,1,"We are given the following equations involving positive numbers $ a, b, c $",,1,length,115,16,0.2075,"Suppose $a$, $b,$ and $c$ are positive numbers satisfying $a^2/b = 1, b^2/c = 2, c^2/a = 3$. Find $a$."
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/37,high_school_mathematics,2,"We are given the following equations with positive numbers $ a, b, c $",,1,length,108,16,0.2088,"Suppose $a$, $b,$ and $c$ are positive numbers satisfying $a^2/b = 1, b^2/c = 2, c^2/a = 3$. Find $a$."
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/96,high_school_mathematics,1,"We are given:
+
+- John has 12 marbles, all of different",,1,length,110,16,0.2122,"John has 12 marbles of different colors, including one red, one green, and one blue marble. In how many ways can he choose 4 marbles, if exactly one of the chosen marbles is red, green, or blue?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/96,high_school_mathematics,2,"We are given:
+
+- John has 12 marbles of **different colors",,1,length,117,16,0.2122,"John has 12 marbles of different colors, including one red, one green, and one blue marble. In how many ways can he choose 4 marbles, if exactly one of the chosen marbles is red, green, or blue?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/90,high_school_mathematics,1,"We are given the expression:
+
+$$
+\frac{-\frac{18",,1,length,106,16,0.2089,What is $$\frac{-\frac{18}{7}}{-\frac{6}{5}}?$$
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/90,high_school_mathematics,2,"We are given the expression:
+
+$$
+\frac{-\frac{18",,1,length,99,16,0.2111,What is $$\frac{-\frac{18}{7}}{-\frac{6}{5}}?$$
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/85,high_school_mathematics,1,We are asked to find the **sum of the primes between 100,,1,length,92,16,0.2049,"Find the sum of the primes between 100 and 200, inclusive, that are 1 or 2 more than a perfect square."
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/85,high_school_mathematics,2,We are asked to find the **sum of the prime numbers between 10,,1,length,99,16,0.2061,"Find the sum of the primes between 100 and 200, inclusive, that are 1 or 2 more than a perfect square."
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_mathematics/47,high_school_mathematics,1,"We are given two lines:
+
+1. $ x + 2y + ",,1,length,109,16,0.2083,The graph of the equation $x + 2y + 3 = 0$ is perpendicular to the graph of the equation $ax + 2y + 3 = 0$. What is the value of $a$?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_mathematics/47,high_school_mathematics,2,"We are given two lines:
+
+1. $ x + 2y + ",,1,length,102,16,0.2107,The graph of the equation $x + 2y + 3 = 0$ is perpendicular to the graph of the equation $ax + 2y + 3 = 0$. What is the value of $a$?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/93,high_school_physics,1,"The question involves a spherical charge distribution with volume charge density ρ = ar,",,1,length,141,16,0.2172,"A spherical charge distribution varies with the radius r by the equation ρ = ar, where ρ is the volume charge density and a is a positive constant. The distribution goes out to a radius R. Which of the following is true of the electric field strength due to this charge distribution at a distance r from the center?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/93,high_school_physics,2,To determine the electric field strength due to a spherical charge distribution with volume charge density,,1,length,148,16,0.2181,"A spherical charge distribution varies with the radius r by the equation ρ = ar, where ρ is the volume charge density and a is a positive constant. The distribution goes out to a radius R. Which of the following is true of the electric field strength due to this charge distribution at a distance r from the center?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/35,high_school_physics,1,A,A,0,stop,129,2,0.0573,"Two traveling waves of equal frequency, one of amplitude 4 cm and the other of amplitude 6 cm, superimpose in a single medium. Which of the following best describes the displacement, D, of the resultant wave?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/35,high_school_physics,2,A,A,0,stop,122,2,0.0605,"Two traveling waves of equal frequency, one of amplitude 4 cm and the other of amplitude 6 cm, superimpose in a single medium. Which of the following best describes the displacement, D, of the resultant wave?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/4,high_school_physics,1,D,D,0,stop,175,2,0.068,"A person can stand outside on a cold day for hours without ill effect, but falling into a cold lake can kill a person in a matter of minutes. Which of the following is the primary reason for this phenomenon?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/4,high_school_physics,2,D,D,0,stop,182,2,0.072,"A person can stand outside on a cold day for hours without ill effect, but falling into a cold lake can kill a person in a matter of minutes. Which of the following is the primary reason for this phenomenon?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/90,high_school_physics,1,"To estimate the gravitational force of the Earth on the Moon, we use Newton's",,1,length,157,16,0.2148,"The mass of the Earth is 5.97 × 10^24 kg. The Moon, whose center is 3.84 × 10^8 m from the Earth’s center, has mass 7.35 × 10^22 kg. Which of the following is the best estimate of the gravitational force of the Earth on the Moon?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/90,high_school_physics,2,"To estimate the gravitational force between the Earth and the Moon, we use Newton's",,1,length,150,16,0.2286,"The mass of the Earth is 5.97 × 10^24 kg. The Moon, whose center is 3.84 × 10^8 m from the Earth’s center, has mass 7.35 × 10^22 kg. Which of the following is the best estimate of the gravitational force of the Earth on the Moon?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/74,high_school_physics,1,"B. the same as the field found by B
+
+Explanation: The electric field",B,0,length,131,16,0.215,"Experimenter A uses a very small test charge qo, and experimenter B uses a test charge 2qo to measure an electric field produced by two parallel plates. A finds a field that is"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/74,high_school_physics,2,"B. the same as the field found by B
+
+Explanation: The electric field",B,0,length,138,16,0.2232,"Experimenter A uses a very small test charge qo, and experimenter B uses a test charge 2qo to measure an electric field produced by two parallel plates. A finds a field that is"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/37,high_school_physics,1,C. Both the length and area,C,0,stop,122,8,0.1233,Heat is added to a cylindrical aluminum rod of radius Q and length ℓ. The temperature difference between the two ends of the rod varies from 10°C to 20°C. What geometric factors will influence the rate heat is transferred along the rod?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/37,high_school_physics,2,C. Both the length and area,C,0,stop,115,8,0.122,Heat is added to a cylindrical aluminum rod of radius Q and length ℓ. The temperature difference between the two ends of the rod varies from 10°C to 20°C. What geometric factors will influence the rate heat is transferred along the rod?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/34,high_school_physics,1,"We are given:
+
+- Object distance, $ u = -10 $ cm",,1,length,99,16,0.2061,An object is placed 10 cm in front of a diverging mirror. What is the focal length of the mirror if the image appears 2 cm behind the mirror?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/34,high_school_physics,2,"We are given:
+
+- Object distance, \( u = -10 \)",,1,length,106,16,0.2048,An object is placed 10 cm in front of a diverging mirror. What is the focal length of the mirror if the image appears 2 cm behind the mirror?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/83,high_school_physics,1,A,A,0,stop,103,2,0.0519,"A moving 1.5-kg cart collides with and sticks to a 0.5-kg cart which was initially at rest. Immediately after the collision, the carts each have the same ______ as each other."
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/83,high_school_physics,2,A,A,0,stop,96,2,0.0489,"A moving 1.5-kg cart collides with and sticks to a 0.5-kg cart which was initially at rest. Immediately after the collision, the carts each have the same ______ as each other."
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/65,high_school_physics,1,"B. An upright, virtual image about 20 cm in front of her",B,0,length,174,16,0.2259,"Optometrists use a linear scale of lens power, measured in diopters, to prescribe corrective lenses. Sufferers of myopia, or nearsightedness, have difficulty resolving distant objects because the lenses in their eyes are too strong. If a myopic person has a prescription of -5 diopters, what image do her corrective lenses create for distant objects?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/65,high_school_physics,2,"B. An upright, virtual image about 20 cm in front of her",B,0,length,181,16,0.233,"Optometrists use a linear scale of lens power, measured in diopters, to prescribe corrective lenses. Sufferers of myopia, or nearsightedness, have difficulty resolving distant objects because the lenses in their eyes are too strong. If a myopic person has a prescription of -5 diopters, what image do her corrective lenses create for distant objects?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_physics/73,high_school_physics,1,To find the percentage of the object's volume that is above the surface of the,,1,length,111,16,0.2087,"An object of volume 2 × 10^-3 m^3 and weight 6 N is placed into a tank of water, where it floats. What percentage of the object's volume is above the surface of the water?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_physics/73,high_school_physics,2,To find the percentage of the object's volume that is above the surface of the,,1,length,104,16,0.2078,"An object of volume 2 × 10^-3 m^3 and weight 6 N is placed into a tank of water, where it floats. What percentage of the object's volume is above the surface of the water?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/63,high_school_statistics,1,D,D,0,stop,401,2,0.1254,"A farmer who raises hens for egg production wants his eggs to have a mean mass of 56 grams. He is considering the purchase of a different type of hen, so he took a random sample of 18 eggs laid by this type of hen. The distribution of the masses is symmetric and mound-shaped with a mean of 54.1 grams and no outliers. The farmer conducted a t-test to see if there is evidence that the eggs from these hens have a mean mass that is different from 56 g and got a test statistic of t= -1.973. If he uses a 5% significance level, which is the correct conclusion and reason?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/63,high_school_statistics,2,D,D,0,stop,408,2,0.145,"A farmer who raises hens for egg production wants his eggs to have a mean mass of 56 grams. He is considering the purchase of a different type of hen, so he took a random sample of 18 eggs laid by this type of hen. The distribution of the masses is symmetric and mound-shaped with a mean of 54.1 grams and no outliers. The farmer conducted a t-test to see if there is evidence that the eggs from these hens have a mean mass that is different from 56 g and got a test statistic of t= -1.973. If he uses a 5% significance level, which is the correct conclusion and reason?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/56,high_school_statistics,1,"We are given:
+
+- The average number of tropical cyclones per year: ",,1,length,159,16,0.2227,"During the years 1886 through 2000 there were an average of 8.7 tropical cyclones per year, of which an average of 5.1 became hurricanes. Assuming that the probability of any cyclone becoming a hurricane is independent of what happens to any other cyclone, if there are five cyclones in one year, what is the probability that at least three become hurricanes?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/56,high_school_statistics,2,"We are given:
+
+- The average number of tropical cyclones per year: ",,1,length,152,16,0.2302,"During the years 1886 through 2000 there were an average of 8.7 tropical cyclones per year, of which an average of 5.1 became hurricanes. Assuming that the probability of any cyclone becoming a hurricane is independent of what happens to any other cyclone, if there are five cyclones in one year, what is the probability that at least three become hurricanes?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/25,high_school_statistics,1,The question is asking how sure we can be that between 60% and,,1,length,119,16,0.2138,A telephone survey of 400 registered voters showed that 256 had not yet made up their minds 1 month before the election. How sure can we be that between 60% and 68% of the electorate were still undecided at that time?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/25,high_school_statistics,2,To determine how sure we can be that between 60% and 6,,1,length,126,16,0.2226,A telephone survey of 400 registered voters showed that 256 had not yet made up their minds 1 month before the election. How sure can we be that between 60% and 68% of the electorate were still undecided at that time?
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/61,high_school_statistics,1,"We are given:
+
+- Prevalence of heartworm: 10%",,1,length,138,16,0.2146,"A test for heartworm in dogs shows a positive result in 96% of dogs that actually have heartworm, and shows a negative result in 98% of dogs with no heartworm. If heartworm actually occurs in 10% of dogs, what is the probability that a randomly selected dog that tested positive for heartworm actually has heartworm?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/61,high_school_statistics,2,"We are given:
+
+- Prevalence of heartworm: 10%",,1,length,131,16,0.219,"A test for heartworm in dogs shows a positive result in 96% of dogs that actually have heartworm, and shows a negative result in 98% of dogs with no heartworm. If heartworm actually occurs in 10% of dogs, what is the probability that a randomly selected dog that tested positive for heartworm actually has heartworm?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/32,high_school_statistics,1,D,D,0,stop,231,2,0.085,"In a random sample of Toyota car owners, 83 out of 112 said they were satisfied with the Toyota front-wheel drive, while in a similar survey of Subaru owners, 76 out of 81 said they were satisfied with the Subaru four-wheel drive. A 90% confidence interval estimate for the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is reported to be -0.197 ± 0.081. Which is a proper conclusion?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/32,high_school_statistics,2,D,D,0,stop,238,2,0.0932,"In a random sample of Toyota car owners, 83 out of 112 said they were satisfied with the Toyota front-wheel drive, while in a similar survey of Subaru owners, 76 out of 81 said they were satisfied with the Subaru four-wheel drive. A 90% confidence interval estimate for the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is reported to be -0.197 ± 0.081. Which is a proper conclusion?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/8,high_school_statistics,1,"B. The first study is an observational study, while the second is a controlled",B,0,length,210,16,0.2345,"In one study on the effect that eating meat products has on weight level, an SRS of 500 subjects who admitted to eating meat at least once a day had their weights compared with those of an independent SRS of 500 people who claimed to be vegetarians. In a second study, an SRS of 500 subjects were served at least one meat meal per day for 6 months, while an independent SRS of 500 others were chosen to receive a strictly vegetarian diet for 6 months, with weights compared after 6 months."
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/8,high_school_statistics,2,"B. The first study is an observational study, while the second is a controlled",B,0,length,203,16,0.2444,"In one study on the effect that eating meat products has on weight level, an SRS of 500 subjects who admitted to eating meat at least once a day had their weights compared with those of an independent SRS of 500 people who claimed to be vegetarians. In a second study, an SRS of 500 subjects were served at least one meat meal per day for 6 months, while an independent SRS of 500 others were chosen to receive a strictly vegetarian diet for 6 months, with weights compared after 6 months."
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/3,high_school_statistics,1,B. I and III only,B,0,stop,146,7,0.1213,"Which of the following statements is (are) true? I. In order to use a  χ2 procedure, the expected value for each cell of a one- or two-way table must be at least 5. II. In order to use χ2 procedures, you must have at least 2 degrees of freedom. III. In a 4 × 2 two-way table, the number of degrees of freedom is 3."
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/3,high_school_statistics,2,B. I and III only,B,0,stop,153,7,0.1272,"Which of the following statements is (are) true? I. In order to use a  χ2 procedure, the expected value for each cell of a one- or two-way table must be at least 5. II. In order to use χ2 procedures, you must have at least 2 degrees of freedom. III. In a 4 × 2 two-way table, the number of degrees of freedom is 3."
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/6,high_school_statistics,1,"We are given:
+
+- The average weight of a player: 248",,1,length,138,16,0.2186,"Players in the National Football League weigh, on average, about 248 pounds with a standard deviation of about 47 pounds. If four players are to be selected at random, the expected value of the random variable W, the total combined weight of the four players, is 992 pounds. The standard deviation of Wis approximately"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/6,high_school_statistics,2,The total combined weight $ W $ of four randomly selected players is the sum of,,1,length,131,16,0.2181,"Players in the National Football League weigh, on average, about 248 pounds with a standard deviation of about 47 pounds. If four players are to be selected at random, the expected value of the random variable W, the total combined weight of the four players, is 992 pounds. The standard deviation of Wis approximately"
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/19,high_school_statistics,1,"C. Continued production of wrong size ball bearings
+
+Explanation:  
+A Type II",C,0,length,218,16,0.2372,"An assembly line machine is supposed to turn out ball bearings with a diameter of 1.25 centimeters. Each morning the first 30 bearings produced are pulled and measured. If their mean diameter is under 1.23 centimeters or over 1.27 centimeters, the machinery is stopped and an engineer is called to make adjustments before production is resumed. The quality control procedure may be viewed as a hypothesis test with the null hypothesis H0: μ = 1.25 and the alternative hypothesis Ha: μ   1.25. The engineer is asked to make adjustments when the null hypothesis is rejected. In test terminology, what would a Type II error result in?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/19,high_school_statistics,2,"C. Continued production of wrong size ball bearings
+
+Explanation:  
+A Type II",C,0,length,225,16,0.2476,"An assembly line machine is supposed to turn out ball bearings with a diameter of 1.25 centimeters. Each morning the first 30 bearings produced are pulled and measured. If their mean diameter is under 1.23 centimeters or over 1.27 centimeters, the machinery is stopped and an engineer is called to make adjustments before production is resumed. The quality control procedure may be viewed as a hypothesis test with the null hypothesis H0: μ = 1.25 and the alternative hypothesis Ha: μ   1.25. The engineer is asked to make adjustments when the null hypothesis is rejected. In test terminology, what would a Type II error result in?"
+qwen3:4b-instruct-2507-q4_K_M,expert,high_school_statistics/39,high_school_statistics,1,D. There is insufficient information to answer this question.,D,0,stop,108,12,0.1664,What is the probability of a Type II error when a hypothesis test is being conducted at the 10% significance level (α = 0.10)?
+qwen3:4b-instruct-2507-q4_K_M,baseline,high_school_statistics/39,high_school_statistics,2,D. There is insufficient information to answer this question.,D,0,stop,101,12,0.1639,What is the probability of a Type II error when a hypothesis test is being conducted at the 10% significance level (α = 0.10)?
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/67,professional_accounting,1,C. Rigg Steele and Urco.,C,0,stop,141,10,0.1491,Rigg Steele and Urco Corps. all accrual-basis calendar-year C corporations have only voting common stock outstanding. Rigg owns 85 percent of Steele and 40 percent of Urco. Steele owns 50 percent of Urco. Which group of corporations qualifies as an affiliated group and may join in the filing of a consolidated federal income tax return?
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/67,professional_accounting,2,C. Rigg Steele and Urco.,C,0,stop,148,10,0.1601,Rigg Steele and Urco Corps. all accrual-basis calendar-year C corporations have only voting common stock outstanding. Rigg owns 85 percent of Steele and 40 percent of Urco. Steele owns 50 percent of Urco. Which group of corporations qualifies as an affiliated group and may join in the filing of a consolidated federal income tax return?
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/89,professional_accounting,1,C. No Yes,C,0,stop,92,5,0.0836,Which characteristic of information in the statistical tables included in a comprehensive annual financial report differentiates it from information contained in the financial statements? Data covering financial trends Fiscal years
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/89,professional_accounting,2,C. No Yes,C,0,stop,85,5,0.079,Which characteristic of information in the statistical tables included in a comprehensive annual financial report differentiates it from information contained in the financial statements? Data covering financial trends Fiscal years
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/3,professional_accounting,1,"C. $40,000",C,0,stop,136,10,0.1446,Large City does not use the modified approach to account for roads. At the beginning of the current year the city spent $800000 on new roads. The roads have a 20-year useful life. What amount should Large City report as an expense related to the new roads in the statement of activities for the current year?
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/3,professional_accounting,2,"C. $40,000",C,0,stop,143,10,0.1489,Large City does not use the modified approach to account for roads. At the beginning of the current year the city spent $800000 on new roads. The roads have a 20-year useful life. What amount should Large City report as an expense related to the new roads in the statement of activities for the current year?
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/82,professional_accounting,1,"We are given:
+
+- Return on Total Assets (ROA) = 8",,1,length,130,16,0.212,"Felton Farm Supplies, Inc., has an 8 percent return on total assets of $300,000 and a net profit margin of 5 percent. What are its sales?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/82,professional_accounting,2,"We are given:
+
+- Return on Total Assets (ROA) = 8",,1,length,123,16,0.2133,"Felton Farm Supplies, Inc., has an 8 percent return on total assets of $300,000 and a net profit margin of 5 percent. What are its sales?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/37,professional_accounting,1,"We are given:
+
+- Lind Co. pays salaries every other Friday for a ",,1,length,175,16,0.2325,"Lind Co.'s salaries expense of $10,000 is paid every other Friday for the 10 workdays then ending. Lind's employees do not work on Saturdays and Sundays. The last payroll was paid on June 18. On Wednesday, June 30, the month-end balance in the salaries expense account before accruals was $14,000. What amount should Lind report as salaries expense in its income statement for the month ended June 30?"
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/37,professional_accounting,2,"To determine the correct salaries expense for the month ended June 30, we",,1,length,182,16,0.2381,"Lind Co.'s salaries expense of $10,000 is paid every other Friday for the 10 workdays then ending. Lind's employees do not work on Saturdays and Sundays. The last payroll was paid on June 18. On Wednesday, June 30, the month-end balance in the salaries expense account before accruals was $14,000. What amount should Lind report as salaries expense in its income statement for the month ended June 30?"
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/42,professional_accounting,1,"To find the ending accounts receivable balance, we use the formula for the average",,1,length,130,16,0.214,"Kanji Company had sales last year of $265 million, including cash sales of $25 million. If its average collection period was 36 days, its ending accounts receivable balance is closest to . (Assume a 365-day year.)"
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/42,professional_accounting,2,"To find the ending accounts receivable balance, we use the formula for the average",,1,length,123,16,0.2201,"Kanji Company had sales last year of $265 million, including cash sales of $25 million. If its average collection period was 36 days, its ending accounts receivable balance is closest to . (Assume a 365-day year.)"
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/47,professional_accounting,1,B,B,0,stop,141,2,0.0625,In the statement of activities for a governmental entity revenues such as charges for building permits garbage collection and dog licenses are reported as which of the following?
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/47,professional_accounting,2,B,B,0,stop,148,2,0.0703,In the statement of activities for a governmental entity revenues such as charges for building permits garbage collection and dog licenses are reported as which of the following?
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/50,professional_accounting,1,"The intrinsic value of a call option is calculated as:
+
+**Intrinsic Value =",,1,length,141,16,0.2136,"Smythe Co. invested $200 in a call option for 100 shares of Gin Co. $.50 par common stock, when the market price was $10 per share. The option expired in three months and had an exercise price of $9 per share. What was the intrinsic value of the call option at the time of initial investment?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/50,professional_accounting,2,"The intrinsic value of a call option is calculated as:
+
+**Intrinsic Value =",,1,length,134,16,0.2184,"Smythe Co. invested $200 in a call option for 100 shares of Gin Co. $.50 par common stock, when the market price was $10 per share. The option expired in three months and had an exercise price of $9 per share. What was the intrinsic value of the call option at the time of initial investment?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/59,professional_accounting,1,C,C,0,stop,176,2,0.0703,"Under the Sales Article of the UCC, which of the following circumstances best describes how the implied warranty of fitness for a particular purpose arises in a sale of goods transaction?"
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/59,professional_accounting,2,C,C,0,stop,183,2,0.0773,"Under the Sales Article of the UCC, which of the following circumstances best describes how the implied warranty of fitness for a particular purpose arises in a sale of goods transaction?"
+qwen3:4b-instruct-2507-q4_K_M,expert,professional_accounting/55,professional_accounting,1,C,C,0,stop,225,2,0.0793,During an engagement to compile the financial statements of a nonissuer an accountant becomes aware that management had stated land at appraised value and that if GAAP had been followed both the land account and stockholders' equity would have been decreased by $1 million a material amount. The accountant decides to modify the standard compilation report because management will not revise the financial statements. Under these circumstances the accountant should
+qwen3:4b-instruct-2507-q4_K_M,baseline,professional_accounting/55,professional_accounting,2,C,C,0,stop,218,2,0.0851,During an engagement to compile the financial statements of a nonissuer an accountant becomes aware that management had stated land at appraised value and that if GAAP had been followed both the land account and stockholders' equity would have been decreased by $1 million a material amount. The accountant decides to modify the standard compilation report because management will not revise the financial statements. Under these circumstances the accountant should
+granite4.1:8b,baseline,abstract_algebra/49,abstract_algebra,1,To find the inverse of \(-i\) in the multiplicative group \(\,,1,length,75,16,0.4219,"The inverse of -i in the multiplicative group, {1, -1, i , -i} is"
+granite4.1:8b,expert,abstract_algebra/49,abstract_algebra,2,"C
+
+Explanation: In the multiplicative group \(\{1, -1",C,0,length,83,16,0.3579,"The inverse of -i in the multiplicative group, {1, -1, i , -i} is"
+granite4.1:8b,expert,abstract_algebra/40,abstract_algebra,1,The characteristic of a ring is the smallest positive integer \( n \) such that,,1,length,70,16,0.4063,Find the characteristic of the ring Z x Z.
+granite4.1:8b,baseline,abstract_algebra/40,abstract_algebra,2,The characteristic of a ring is the smallest positive integer \( n \) such that,,1,length,62,16,0.3266,Find the characteristic of the ring Z x Z.
+granite4.1:8b,baseline,abstract_algebra/44,abstract_algebra,1,"C
+
+**Explanation:**
+
+- **Statement 1:** *There exists a",C,0,length,104,16,0.3358,Statement 1 | There exists a free abelian group of every positive integer rank. Statement 2 | A finitely generated abelian group is free abelian if its Betti number equals the number of elements in some generating set.
+granite4.1:8b,expert,abstract_algebra/44,abstract_algebra,2,"C
+
+**Explanation:**
+
+1. **Statement 1:** *There exists",C,0,length,112,16,0.3838,Statement 1 | There exists a free abelian group of every positive integer rank. Statement 2 | A finitely generated abelian group is free abelian if its Betti number equals the number of elements in some generating set.
+granite4.1:8b,expert,abstract_algebra/99,abstract_algebra,1,"A
+
+**Explanation:**
+
+1. **Statement 1:** *Every group",A,0,length,126,16,0.3537,Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.
+granite4.1:8b,baseline,abstract_algebra/99,abstract_algebra,2,A,A,0,stop,118,2,0.0923,Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.
+granite4.1:8b,baseline,abstract_algebra/28,abstract_algebra,1,"C
+
+**Explanation:**
+
+1. **Statement 1:** *If a",C,0,length,114,16,0.3553,"Statement 1 | If a group has an element of order 15 it must have at least 8 elements of order 15. Statement 2 | If a group has more than 8 elements of order 15, it must have at least 16 elements of order 15."
+granite4.1:8b,expert,abstract_algebra/28,abstract_algebra,2,"**Step‑by‑step reasoning**
+
+1. **Interpret the statements**",,1,length,122,16,0.3676,"Statement 1 | If a group has an element of order 15 it must have at least 8 elements of order 15. Statement 2 | If a group has more than 8 elements of order 15, it must have at least 16 elements of order 15."
+granite4.1:8b,expert,abstract_algebra/36,abstract_algebra,1,"**Step‑by‑step reasoning**
+
+1. **Identify the set \(",,1,length,97,16,0.3418,Let G denoted the set of all n x n non-singular matrices with rational numbers as entries. Then under multiplication G is a/an
+granite4.1:8b,baseline,abstract_algebra/36,abstract_algebra,2,"C
+
+Explanation:
+- The set \( G \) consists of all \( n",C,0,length,89,16,0.3562,Let G denoted the set of all n x n non-singular matrices with rational numbers as entries. Then under multiplication G is a/an
+granite4.1:8b,baseline,abstract_algebra/50,abstract_algebra,1,To find the zeros of the polynomial \(x^2 + 1\) in,,1,length,83,16,0.347,Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^2 + 1 in Z_2
+granite4.1:8b,expert,abstract_algebra/50,abstract_algebra,2,To find the zeros of the polynomial \(x^2 + 1\) in,,1,length,91,16,0.3443,Find all zeros in the indicated finite field of the given polynomial with coefficients in that field. x^2 + 1 in Z_2
+granite4.1:8b,expert,abstract_algebra/91,abstract_algebra,1,To determine the generator for the finite field \(\mathbb{Z}_7,,1,length,71,16,0.3345,Find the generator for the finite field Z_7.
+granite4.1:8b,baseline,abstract_algebra/91,abstract_algebra,2,"B
+
+Explanation: In the finite field \(\mathbb{Z}_7",B,0,length,63,16,0.3369,Find the generator for the finite field Z_7.
+granite4.1:8b,baseline,abstract_algebra/55,abstract_algebra,1,"A
+
+Explanation:
+- **Statement 1**: True. By the structure theorem",A,0,length,114,16,0.3569,"Statement 1 | If K is a nonzero subgroup of a finitely generated free abelian group, then K is free abelian. Statement 2 | If K is a nonzero subgroup of a finitely generated free abelian group, then G / K is free abelian."
+granite4.1:8b,expert,abstract_algebra/55,abstract_algebra,2,"A
+
+**Explanation:**
+
+1. **Statement 1:**  
+   Let",A,0,length,122,16,0.3603,"Statement 1 | If K is a nonzero subgroup of a finitely generated free abelian group, then K is free abelian. Statement 2 | If K is a nonzero subgroup of a finitely generated free abelian group, then G / K is free abelian."
+granite4.1:8b,expert,abstract_algebra/73,abstract_algebra,1,To find the maximum possible order for an element of the symmetric group \( S_n,,1,length,77,16,0.3359,Find the maximum possible order for an element of S_n for n = 10.
+granite4.1:8b,baseline,abstract_algebra/73,abstract_algebra,2,To find the maximum possible order for an element of the symmetric group \( S_{,,1,length,69,16,0.3358,Find the maximum possible order for an element of S_n for n = 10.
+granite4.1:8b,baseline,college_chemistry/59,college_chemistry,1,To determine the maximum number of phases that can be at equilibrium in a three-component,,1,length,73,16,0.3352,What is the maximum number of phases that can be at equilibrium with each other in a three component mixture?
+granite4.1:8b,expert,college_chemistry/59,college_chemistry,2,To determine the maximum number of phases that can be in equilibrium in a three-component,,1,length,80,16,0.3529,What is the maximum number of phases that can be at equilibrium with each other in a three component mixture?
+granite4.1:8b,expert,college_chemistry/8,college_chemistry,1,To determine which 0.1 M aqueous solution has the lowest,,1,length,86,16,0.3428,"Considering 0.1 M aqueous solutions of each of the following, which solution has the lowest pH?"
+granite4.1:8b,baseline,college_chemistry/8,college_chemistry,2,"To determine which solution has the lowest pH, we need to consider the nature of",,1,length,79,16,0.3468,"Considering 0.1 M aqueous solutions of each of the following, which solution has the lowest pH?"
+granite4.1:8b,baseline,college_chemistry/25,college_chemistry,1,To determine the magnetic field at which protons in the molecule would have the fastest,,1,length,108,16,0.3501,A molecule has a rotational correlation time of 1 ns. At what magnetic field would protons in this molecule have the fastest spin-lattice relaxation? [Use eqns 5.3 and 5.4.]
+granite4.1:8b,expert,college_chemistry/25,college_chemistry,2,To determine the magnetic field at which protons in the molecule would have the fastest,,1,length,115,16,0.3528,A molecule has a rotational correlation time of 1 ns. At what magnetic field would protons in this molecule have the fastest spin-lattice relaxation? [Use eqns 5.3 and 5.4.]
+granite4.1:8b,expert,college_chemistry/11,college_chemistry,1,"To solve this problem, we need to relate the chemical shifts to the electronic exc",,1,length,195,16,0.4003,"The 99Ru chemical shift of [Ru(H2O)6]2+ is 16,050 ppm relative to [Ru(CN)6]2- at 0 ppm. The electronic excitation energies of [Ru(H2O)6]2+, [Ru(CN)6]2- and [Ru(NH3)6]2+ are 18,900, 40,000 and 25,600 cm-1 respectively. Assuming that the chemical shift differences are dominated by paramagnetic currents, determine the chemical shift of [Ru(NH3)6]2+."
+granite4.1:8b,baseline,college_chemistry/11,college_chemistry,2,"To solve this problem, we need to relate the chemical shifts to the electronic exc",,1,length,188,16,0.4027,"The 99Ru chemical shift of [Ru(H2O)6]2+ is 16,050 ppm relative to [Ru(CN)6]2- at 0 ppm. The electronic excitation energies of [Ru(H2O)6]2+, [Ru(CN)6]2- and [Ru(NH3)6]2+ are 18,900, 40,000 and 25,600 cm-1 respectively. Assuming that the chemical shift differences are dominated by paramagnetic currents, determine the chemical shift of [Ru(NH3)6]2+."
+granite4.1:8b,baseline,college_chemistry/33,college_chemistry,1,"To find the concentration of dissolved CO₂, we use Henry's law:
+
+\[",,1,length,113,16,0.3613,The Henry’s law constant for CO2 dissolved in water at 25°C is 30.0 atm M^−1. The concentration of dissolved CO2 in a vessel pressurized with 2.0 atm of CO2 is
+granite4.1:8b,expert,college_chemistry/33,college_chemistry,2,To find the concentration of dissolved CO₂ in water at 25°C using Henry,,1,length,120,16,0.36,The Henry’s law constant for CO2 dissolved in water at 25°C is 30.0 atm M^−1. The concentration of dissolved CO2 in a vessel pressurized with 2.0 atm of CO2 is
+granite4.1:8b,expert,college_chemistry/53,college_chemistry,1,"To determine the remaining activity of the radioactive isotope after 24 hours, we",,1,length,134,16,0.3686,"A radioactive isotope, which is used in diagnostic imaging, has a half-life of 6.0 hours. If a quantity of this isotope has an activity of 150 mCi when it is delivered to a hospital, how much activity will remain 24 hours after delivery? (mCi = microcuries)"
+granite4.1:8b,baseline,college_chemistry/53,college_chemistry,2,"To determine the remaining activity after 24 hours, we use the concept of half",,1,length,127,16,0.3709,"A radioactive isotope, which is used in diagnostic imaging, has a half-life of 6.0 hours. If a quantity of this isotope has an activity of 150 mCi when it is delivered to a hospital, how much activity will remain 24 hours after delivery? (mCi = microcuries)"
+granite4.1:8b,baseline,college_chemistry/49,college_chemistry,1,"To determine which solution has the highest ionic strength, we use the formula for",,1,length,95,16,0.3513,"Of the following solutions, which will have the highest ionic strength? (Assume complete dissociation.)"
+granite4.1:8b,expert,college_chemistry/49,college_chemistry,2,"To determine which solution has the highest ionic strength, we use the formula for",,1,length,102,16,0.3553,"Of the following solutions, which will have the highest ionic strength? (Assume complete dissociation.)"
+granite4.1:8b,expert,college_chemistry/64,college_chemistry,1,"To determine which reaction is most likely to occur based on oxidation-reduction potential,",,1,length,174,16,0.3976,"On the basis of oxidation-reduction potential, which of the following is most likely to occur?"
+granite4.1:8b,baseline,college_chemistry/64,college_chemistry,2,"To determine which reaction is most likely to occur based on oxidation-reduction potential,",,1,length,167,16,0.4004,"On the basis of oxidation-reduction potential, which of the following is most likely to occur?"
+granite4.1:8b,baseline,college_chemistry/34,college_chemistry,1,"To determine which compound has the lowest melting point, we need to consider the type",,1,length,66,16,0.3381,"Of the following compounds, which has the lowest melting point?"
+granite4.1:8b,expert,college_chemistry/34,college_chemistry,2,"To determine which compound has the lowest melting point, we need to consider the type",,1,length,73,16,0.3363,"Of the following compounds, which has the lowest melting point?"
+granite4.1:8b,expert,college_chemistry/13,college_chemistry,1,To find the maximum value of the z-component of the spin angular momentum (\(,,1,length,123,16,0.3569,What is the maximum value of the z-component of the spin angular momentum of 43Ca? [I = 7⁄2]
+granite4.1:8b,baseline,college_chemistry/13,college_chemistry,2,To find the maximum value of the z-component of the spin angular momentum (\(,,1,length,116,16,0.3626,What is the maximum value of the z-component of the spin angular momentum of 43Ca? [I = 7⁄2]
+granite4.1:8b,baseline,college_mathematics/50,college_mathematics,1,"D
+
+Explanation: The number of nonisomorphic trees with \( n \)",D,0,length,74,16,0.3375,A tree is a connected graph with no cycles. How many nonisomorphic trees with 5 vertices exist?
+granite4.1:8b,expert,college_mathematics/50,college_mathematics,2,"D
+
+Explanation: The number of nonisomorphic trees with \( n \)",D,0,length,81,16,0.3512,A tree is a connected graph with no cycles. How many nonisomorphic trees with 5 vertices exist?
+granite4.1:8b,expert,college_mathematics/41,college_mathematics,1,"**Step‑by‑step reasoning**
+
+1. The condition \(A = A",,1,length,100,16,0.3516,"Let I != A != -I, where I is the identity matrix and A is a real 2 x 2 matrix. If A = A^(-1), then the trace of A is"
+granite4.1:8b,baseline,college_mathematics/41,college_mathematics,2,"**Step‑by‑step reasoning**
+
+1. The condition \(A = A",,1,length,93,16,0.3531,"Let I != A != -I, where I is the identity matrix and A is a real 2 x 2 matrix. If A = A^(-1), then the trace of A is"
+granite4.1:8b,baseline,college_mathematics/81,college_mathematics,1,"To determine which statement is true, we need to analyze the function \( f(x",,1,length,134,16,0.3685,"Let f(x,y) = x^2 - 2xy + y^3 for all real x and y. Which of the following is true?"
+granite4.1:8b,expert,college_mathematics/81,college_mathematics,2,"**Step‑by‑step analysis**
+
+1. **Compute the first‑order",,1,length,141,16,0.3691,"Let f(x,y) = x^2 - 2xy + y^3 for all real x and y. Which of the following is true?"
+granite4.1:8b,expert,college_mathematics/64,college_mathematics,1,"To determine the maximum number of acute angles in a convex 10-gon,",,1,length,79,16,0.3378,The maximum number of acute angles in a convex 10-gon in the Euclidean plane is
+granite4.1:8b,baseline,college_mathematics/64,college_mathematics,2,"To determine the maximum number of acute angles in a convex 10-gon,",,1,length,72,16,0.3396,The maximum number of acute angles in a convex 10-gon in the Euclidean plane is
+granite4.1:8b,baseline,college_mathematics/67,college_mathematics,1,"To determine the valid intervals of convergence for a power series, we need to consider",,1,length,125,16,0.3628,"Which of the following are valid intervals of convergence for a power series?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)"
+granite4.1:8b,expert,college_mathematics/67,college_mathematics,2,"To determine the valid intervals of convergence for a power series, we need to consider",,1,length,132,16,0.3706,"Which of the following are valid intervals of convergence for a power series?
+(I) [−1, 3)
+(II) (−∞, 0]
+(III) [2, 2] ∪ [3, 3]
+(IV) (−∞,∞)"
+granite4.1:8b,expert,college_mathematics/25,college_mathematics,1,To determine which circle has the greatest number of points of intersection with the parab,,1,length,118,16,0.353,Which of the following circles has the greatest number of points of intersection with the parabola x^2 = y + 4 ?
+granite4.1:8b,baseline,college_mathematics/25,college_mathematics,2,To determine which circle has the greatest number of points of intersection with the parab,,1,length,111,16,0.3598,Which of the following circles has the greatest number of points of intersection with the parabola x^2 = y + 4 ?
+granite4.1:8b,baseline,college_mathematics/80,college_mathematics,1,The sum of two ideals \(U\) and \(V\) (denoted \(,,1,length,132,16,0.369,"Let R be a ring and let U and V be (two-sided) ideals of R. Which of the following must also be ideals of R ?
+I. {u + v : u \in and v \in V}
+II. {uv : u \in U and v \in V}
+III. {x : x \in U and x \in V}"
+granite4.1:8b,expert,college_mathematics/80,college_mathematics,2,"**Step‑by‑step reasoning**
+
+1. **Sum of two ideals**",,1,length,139,16,0.3696,"Let R be a ring and let U and V be (two-sided) ideals of R. Which of the following must also be ideals of R ?
+I. {u + v : u \in and v \in V}
+II. {uv : u \in U and v \in V}
+III. {x : x \in U and x \in V}"
+granite4.1:8b,expert,college_mathematics/98,college_mathematics,1,"To determine which set has the greatest cardinality, we compare the cardinalities of",,1,length,93,16,0.3465,Which of the following sets has the greatest cardinality?
+granite4.1:8b,baseline,college_mathematics/98,college_mathematics,2,"To determine which set has the greatest cardinality, we compare the cardinalities of",,1,length,86,16,0.3463,Which of the following sets has the greatest cardinality?
+granite4.1:8b,baseline,college_mathematics/13,college_mathematics,1,To determine the dimensions of the null space \( n \) and the range \(,,1,length,138,16,0.368,"Suppose P is the set of polynomials with coefficients in Z_5 and degree less than or equal to 7. If the operator D sends p(x) in P to its derivative p′(x), what are the dimensions of the null space n and range r of D?"
+granite4.1:8b,expert,college_mathematics/13,college_mathematics,2,"To solve this problem, we need to analyze the linear operator \( D \)",,1,length,145,16,0.3707,"Suppose P is the set of polynomials with coefficients in Z_5 and degree less than or equal to 7. If the operator D sends p(x) in P to its derivative p′(x), what are the dimensions of the null space n and range r of D?"
+granite4.1:8b,expert,college_mathematics/53,college_mathematics,1,"B
+
+**Explanation:**
+
+To determine for which integers \( n \) (",B,0,length,129,16,0.3631,For which integers n such that 3 <= n <= 11 is there only one group of order n (up to isomorphism)?
+granite4.1:8b,baseline,college_mathematics/53,college_mathematics,2,B,B,0,stop,122,2,0.095,For which integers n such that 3 <= n <= 11 is there only one group of order n (up to isomorphism)?
+granite4.1:8b,baseline,college_physics/57,college_physics,1,"To solve this problem, we first need to determine the equivalent capacitance of the",,1,length,111,16,0.3541,"A 3-microfarad capacitor is connected in series with a 6-microfarad capacitor. When a 300-volt potential difference is applied across this combination, the total energy stored in the two capacitors is"
+granite4.1:8b,expert,college_physics/57,college_physics,2,"To solve this problem, we first need to determine the equivalent capacitance of the",,1,length,118,16,0.3737,"A 3-microfarad capacitor is connected in series with a 6-microfarad capacitor. When a 300-volt potential difference is applied across this combination, the total energy stored in the two capacitors is"
+granite4.1:8b,expert,college_physics/42,college_physics,1,"C
+
+Explanation:
+In a reversible thermodynamic process, the system can be returned",C,0,length,111,16,0.3553,Which of the following is true about any system that undergoes a reversible thermodynamic process?
+granite4.1:8b,baseline,college_physics/42,college_physics,2,"C
+
+Explanation:
+In a reversible thermodynamic process, the system is always in",C,0,length,104,16,0.3682,Which of the following is true about any system that undergoes a reversible thermodynamic process?
+granite4.1:8b,baseline,college_physics/51,college_physics,1,"A
+
+When an organ pipe is open at both ends, it supports all harmon",A,0,length,130,16,0.3684,"The first five harmonics produced by an organ pipe open at both ends are 50 Hz, 100 Hz, 150 Hz, 200 Hz, and 250 Hz. Which of the harmonics, if any, will survive once the pipe is closed at one end?"
+granite4.1:8b,expert,college_physics/51,college_physics,2,"A
+
+When an organ pipe is open at both ends, it supports harmonics",A,0,length,137,16,0.3721,"The first five harmonics produced by an organ pipe open at both ends are 50 Hz, 100 Hz, 150 Hz, 200 Hz, and 250 Hz. Which of the harmonics, if any, will survive once the pipe is closed at one end?"
+granite4.1:8b,expert,college_physics/34,college_physics,1,"To solve this problem, we use the concept of redshift due to relative motion",,1,length,143,16,0.3694,"The hydrogen lines observed in the spectrum of the quasar 3C9 are shifted so far into the red that their wavelengths are three times as long as those observed in the light from hydrogen atoms at rest in a laboratory on Earth. If it is assumed that the shift is entirely due to the relative motion of 3C9 and Earth, the relative speed of the quasar is"
+granite4.1:8b,baseline,college_physics/34,college_physics,2,"To solve this problem, we use the concept of redshift due to relative motion",,1,length,136,16,0.401,"The hydrogen lines observed in the spectrum of the quasar 3C9 are shifted so far into the red that their wavelengths are three times as long as those observed in the light from hydrogen atoms at rest in a laboratory on Earth. If it is assumed that the shift is entirely due to the relative motion of 3C9 and Earth, the relative speed of the quasar is"
+granite4.1:8b,baseline,college_physics/58,college_physics,1,"B
+
+The sign of the charge carriers in a doped semiconductor is determined by",B,0,length,76,16,0.3408,The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?
+granite4.1:8b,expert,college_physics/58,college_physics,2,"B
+
+The sign of the charge carriers in a doped semiconductor is determined by",B,0,length,83,16,0.3385,The sign of the charge carriers in a doped semiconductor can be deduced by measuring which of the following properties?
+granite4.1:8b,expert,college_physics/32,college_physics,1,"C
+
+Explanation:  
+- The principal quantum number \( n \) determines the",C,0,length,82,16,0.3377,An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?
+granite4.1:8b,baseline,college_physics/32,college_physics,2,"C
+
+Explanation:  
+- The \(n = 1\) (first)",C,0,length,75,16,0.3398,An atom has filled n = 1 and n = 2 levels. How many electrons does the atom have?
+granite4.1:8b,baseline,college_physics/4,college_physics,1,"To determine the minimum work required by the heat pump, we use the coefficient of",,1,length,115,16,0.3588,"A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately"
+granite4.1:8b,expert,college_physics/4,college_physics,2,"To determine the minimum work required by the heat pump, we use the coefficient of",,1,length,122,16,0.3621,"A heat pump is to extract heat from an outdoor environment at 7°C and heat the environment indoors to 27°C. For each 15,000 J of heat delivered indoors, the smallest amount of work that must be supplied to the heat pump is approximately"
+granite4.1:8b,expert,college_physics/2,college_physics,1,The power dissipated by a resistor is given by \( P = \frac{,,1,length,103,16,0.3533,"A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?"
+granite4.1:8b,baseline,college_physics/2,college_physics,2,"D
+
+Explanation:
+The power dissipated by a resistor is given by \( P",D,0,length,96,16,0.3551,"A resistor in a circuit dissipates energy at a rate of 1 W. If the voltage across the resistor is doubled, what will be the new rate of energy dissipation?"
+granite4.1:8b,baseline,college_physics/79,college_physics,1,"B
+
+The primary source of the Sun’s energy is the fusion of four hydrogen",B,0,length,103,16,0.3544,The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between
+granite4.1:8b,expert,college_physics/79,college_physics,2,"B
+
+The primary source of the Sun’s energy is the fusion of hydrogen nuclei",B,0,length,110,16,0.3564,The primary source of the Sun’s energy is a series of thermonuclear reactions in which the energy produced is c^2 times the mass difference between
+granite4.1:8b,expert,college_physics/88,college_physics,1,"To solve this problem, we need to understand how the speed of sound affects the",,1,length,117,16,0.3601,"At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?"
+granite4.1:8b,baseline,college_physics/88,college_physics,2,"To solve this problem, we need to understand how the speed of sound affects the",,1,length,110,16,0.3643,"At 20°C, a pipe open at both ends resonates at a frequency of 440 hertz. At what frequency does the same pipe resonate on a particularly cold day when the speed of sound is 3 percent lower than it would be at 20°C ?"
+granite4.1:8b,baseline,elementary_mathematics/85,elementary_mathematics,1,"To find the expected number of seniors attending graduate school, we use the given ratio",,1,length,95,16,0.3529,"At a college, approximately 2 out of 5 seniors go on to attend graduate school. If there are 750 seniors at the college, how many would be expected to attend graduate school?"
+granite4.1:8b,expert,elementary_mathematics/85,elementary_mathematics,2,"To find the expected number of seniors attending graduate school, we use the given ratio",,1,length,102,16,0.3544,"At a college, approximately 2 out of 5 seniors go on to attend graduate school. If there are 750 seniors at the college, how many would be expected to attend graduate school?"
+granite4.1:8b,expert,elementary_mathematics/91,elementary_mathematics,1,To solve the problem \( \frac{18.5 \text{ dol}},,1,length,99,16,0.3463,Solve 18.5 dol over m gal = 3.60 dol over 7.5 gal. Round to the nearest hundredth if necessary.
+granite4.1:8b,baseline,elementary_mathematics/91,elementary_mathematics,2,To solve the problem \(18.5 \text{ dol over } m \,,1,length,92,16,0.3477,Solve 18.5 dol over m gal = 3.60 dol over 7.5 gal. Round to the nearest hundredth if necessary.
+granite4.1:8b,baseline,elementary_mathematics/73,elementary_mathematics,1,"To determine the correct answer, let's analyze the effects of adding the number ",,1,length,95,16,0.3522,"Abe found the mean and median of this list of numbers. 1, 3, 3 If the number 6 were added to the list, then"
+granite4.1:8b,expert,elementary_mathematics/73,elementary_mathematics,2,"**Step‑by‑step reasoning**
+
+1. **Original list:** \(1",,1,length,102,16,0.3558,"Abe found the mean and median of this list of numbers. 1, 3, 3 If the number 6 were added to the list, then"
+granite4.1:8b,expert,elementary_mathematics/34,elementary_mathematics,1,To determine which expression is another way to show \(8 \times 6\,,1,length,90,16,0.3451,Which expression is another way to show 8 x 6?
+granite4.1:8b,baseline,elementary_mathematics/34,elementary_mathematics,2,"D
+
+Explanation:
+To find another way to express \(8 \times 6",D,0,length,83,16,0.3476,Which expression is another way to show 8 x 6?
+granite4.1:8b,baseline,elementary_mathematics/46,elementary_mathematics,1,B,B,0,stop,64,2,0.0676,What is 60% of 30?
+granite4.1:8b,expert,elementary_mathematics/46,elementary_mathematics,2,"B
+
+Explanation: To find 60% of 30, convert the percentage",B,0,length,71,16,0.334,What is 60% of 30?
+granite4.1:8b,expert,elementary_mathematics/7,elementary_mathematics,1,"To round 300.5849 to the nearest hundredth, we look at",,1,length,99,16,0.3451,"A gas station sold 300.5849 gallons of gas in a day. How many gallons of gas did the gas station sell, rounded to the nearest hundredth?"
+granite4.1:8b,baseline,elementary_mathematics/7,elementary_mathematics,2,"D
+
+Explanation: To round 300.5849 to the nearest hundredth",D,0,length,92,16,0.3482,"A gas station sold 300.5849 gallons of gas in a day. How many gallons of gas did the gas station sell, rounded to the nearest hundredth?"
+granite4.1:8b,baseline,elementary_mathematics/60,elementary_mathematics,1,"A
+
+Explanation:
+1. The baker made 232 muffins.
+2.",A,0,length,137,16,0.3678,"A baker made 232 muffins. He sent 190 of the muffins to a local hotel. He will put the rest of the muffins in boxes. Each box can hold 6 muffins. Which equation can be used to find 6, the number of boxes the baker will need?"
+granite4.1:8b,expert,elementary_mathematics/60,elementary_mathematics,2,"A
+
+Explanation:
+1. The baker made 232 muffins.
+2.",A,0,length,144,16,0.3713,"A baker made 232 muffins. He sent 190 of the muffins to a local hotel. He will put the rest of the muffins in boxes. Each box can hold 6 muffins. Which equation can be used to find 6, the number of boxes the baker will need?"
+granite4.1:8b,expert,elementary_mathematics/47,elementary_mathematics,1,"To solve this problem, we use the given ratio of vinegar to oil, which",,1,length,95,16,0.3474,A salad dressing is made by combining 2 parts vinegar with 5 parts oil. How many ounces of oil should be mixed with 9 ounces of vinegar?
+granite4.1:8b,baseline,elementary_mathematics/47,elementary_mathematics,2,"To solve this problem, we use the given ratio of vinegar to oil, which",,1,length,88,16,0.3464,A salad dressing is made by combining 2 parts vinegar with 5 parts oil. How many ounces of oil should be mixed with 9 ounces of vinegar?
+granite4.1:8b,baseline,elementary_mathematics/32,elementary_mathematics,1,To simplify the expression \((2 + 5)^2 - 42\,,1,length,65,16,0.3374,Simplify (2 + 5)^2 − 42.
+granite4.1:8b,expert,elementary_mathematics/32,elementary_mathematics,2,"First, simplify the expression step by step:
+
+1. Calculate the sum inside the",,1,length,72,16,0.3381,Simplify (2 + 5)^2 − 42.
+granite4.1:8b,expert,elementary_mathematics/52,elementary_mathematics,1,"To determine which pair of ratios can form a proportion, we need to check if",,1,length,104,16,0.3513,Which pair of ratios can form a proportion?
+granite4.1:8b,baseline,elementary_mathematics/52,elementary_mathematics,2,"To determine which pair of ratios can form a proportion, we need to check if",,1,length,97,16,0.3556,Which pair of ratios can form a proportion?
+granite4.1:8b,baseline,high_school_chemistry/68,high_school_chemistry,1,B,B,0,stop,75,2,0.071,"Using fundamental trends in electronegativity and bond strength, which of the following should be the strongest acid?"
+granite4.1:8b,expert,high_school_chemistry/68,high_school_chemistry,2,"B
+
+Explanation:
+The strength of an acid in aqueous solution is influenced by",B,0,length,82,16,0.3376,"Using fundamental trends in electronegativity and bond strength, which of the following should be the strongest acid?"
+granite4.1:8b,expert,high_school_chemistry/24,high_school_chemistry,1,"D
+
+Sulfur is the most likely element among the given options to form",D,0,length,101,16,0.3527,"Atoms of four elements are examined: carbon, nitrogen, neon, and sulfur. Atoms of which element are most likely to form a structure with the formula XF6 (where X is one of the four atoms)?"
+granite4.1:8b,baseline,high_school_chemistry/24,high_school_chemistry,2,"D
+
+Sulfur is the most likely element among the given options to form",D,0,length,94,16,0.3571,"Atoms of four elements are examined: carbon, nitrogen, neon, and sulfur. Atoms of which element are most likely to form a structure with the formula XF6 (where X is one of the four atoms)?"
+granite4.1:8b,baseline,high_school_chemistry/49,high_school_chemistry,1,"C
+
+Explanation:
+The given reaction is a redox process where iron is oxid",C,0,length,106,16,0.354,2Ag+(aq) + Fe(s) → 2Ag(s) + Fe2+(aq) Which of the following would cause an increase in potential in the voltaic cell described by the above reaction?
+granite4.1:8b,expert,high_school_chemistry/49,high_school_chemistry,2,"C
+
+**Explanation:**  
+The given reaction is a redox cell:  
+
+",C,0,length,113,16,0.3559,2Ag+(aq) + Fe(s) → 2Ag(s) + Fe2+(aq) Which of the following would cause an increase in potential in the voltaic cell described by the above reaction?
+granite4.1:8b,expert,high_school_chemistry/3,high_school_chemistry,1,"B
+
+Silicon carbide (SiC) is best described as a co",B,0,length,110,16,0.3564,Chemists often ascribe the macroscopic properties of solids to the underlying microscopic structure. Silicon carbide is almost as hard and brittle as diamond. The solid state structure of silicon carbide is often described as
+granite4.1:8b,baseline,high_school_chemistry/3,high_school_chemistry,2,"B
+
+Silicon carbide (SiC) is composed of strong coval",B,0,length,103,16,0.3559,Chemists often ascribe the macroscopic properties of solids to the underlying microscopic structure. Silicon carbide is almost as hard and brittle as diamond. The solid state structure of silicon carbide is often described as
+granite4.1:8b,baseline,high_school_chemistry/18,high_school_chemistry,1,To determine the most probable values for the ionization energy and atomic radius of sodium,,1,length,129,16,0.3689,"Magnesium has an atomic radius of 160 pm and a first ionization energy of 737 kJ. Based on periodic trends and the data given above, what are the most probable values for the ionization energy and atomic radius of sodium?"
+granite4.1:8b,expert,high_school_chemistry/18,high_school_chemistry,2,To determine the most probable values for the ionization energy and atomic radius of sodium,,1,length,136,16,0.3712,"Magnesium has an atomic radius of 160 pm and a first ionization energy of 737 kJ. Based on periodic trends and the data given above, what are the most probable values for the ionization energy and atomic radius of sodium?"
+granite4.1:8b,expert,high_school_chemistry/7,high_school_chemistry,1,"B
+
+Explanation:
+- **A** is correct because higher temperatures increase the kinetic",B,0,length,147,16,0.3715,NH4+(aq) + NO2- (aq) → N2(g) + 2H2O(l) Increasing the temperature of the above reaction will increase the rate of reaction. Which of the following is NOT a reason that increased temperature increases reaction rate?
+granite4.1:8b,baseline,high_school_chemistry/7,high_school_chemistry,2,"B
+
+Explanation:
+- **A** is correct because higher temperatures increase the kinetic",B,0,length,140,16,0.3703,NH4+(aq) + NO2- (aq) → N2(g) + 2H2O(l) Increasing the temperature of the above reaction will increase the rate of reaction. Which of the following is NOT a reason that increased temperature increases reaction rate?
+granite4.1:8b,baseline,high_school_chemistry/1,high_school_chemistry,1,"To determine which subshell's electrons would have the highest velocity after being ejected,",,1,length,98,16,0.3566,"Neutral atoms of chlorine are bombarded by high-energy photons, causing the ejection of electrons from the various filled subshells. Electrons originally from which subshell would have the highest velocity after being ejected?"
+granite4.1:8b,expert,high_school_chemistry/1,high_school_chemistry,2,To determine which subshell's electrons would have the highest velocity after being ejected from,,1,length,105,16,0.355,"Neutral atoms of chlorine are bombarded by high-energy photons, causing the ejection of electrons from the various filled subshells. Electrons originally from which subshell would have the highest velocity after being ejected?"
+granite4.1:8b,expert,high_school_chemistry/38,high_school_chemistry,1,"B
+
+The ion-electron method is typically used for balancing redox reactions in",B,0,length,140,16,0.3667,Which of the following may need to be balanced using the ion-electron method ?
+granite4.1:8b,baseline,high_school_chemistry/38,high_school_chemistry,2,B,B,0,stop,133,2,0.1022,Which of the following may need to be balanced using the ion-electron method ?
+granite4.1:8b,baseline,high_school_chemistry/82,high_school_chemistry,1,To find the molarity of the sodium hydroxide (NaOH) solution,,1,length,105,16,0.3515,What is the molarity of a sodium hydroxide solution that requires 42.6 mL of 0.108 M HCl to neutralize 40.0 mL of the base?
+granite4.1:8b,expert,high_school_chemistry/82,high_school_chemistry,2,To find the molarity of the sodium hydroxide (NaOH) solution,,1,length,112,16,0.3543,What is the molarity of a sodium hydroxide solution that requires 42.6 mL of 0.108 M HCl to neutralize 40.0 mL of the base?
+granite4.1:8b,expert,high_school_chemistry/80,high_school_chemistry,1,To balance the half-reaction for the reduction of bromate ion (\( \,,1,length,118,16,0.3644,"In acid solution the bromate ion, BrO3- can react with other substances, resulting in Br2. Balance the half-reaction for bromate ions forming bromine. The balanced half-reaction has"
+granite4.1:8b,baseline,high_school_chemistry/80,high_school_chemistry,2,To balance the half-reaction for bromate ions (\(\text{BrO,,1,length,111,16,0.3625,"In acid solution the bromate ion, BrO3- can react with other substances, resulting in Br2. Balance the half-reaction for bromate ions forming bromine. The balanced half-reaction has"
+granite4.1:8b,baseline,high_school_mathematics/46,high_school_mathematics,1,"To solve the problem, we start by using the given information to find the coefficients",,1,length,88,16,0.3488,"If $f(x)=ax^6-bx^4+x-1$ and $f(2)=5$, then what is the value of $f(-2)$?"
+granite4.1:8b,expert,high_school_mathematics/46,high_school_mathematics,2,"To solve the problem, we start by using the given information to find the coefficients",,1,length,95,16,0.347,"If $f(x)=ax^6-bx^4+x-1$ and $f(2)=5$, then what is the value of $f(-2)$?"
+granite4.1:8b,expert,high_school_mathematics/11,high_school_mathematics,1,"To find the measure of an interior angle of a regular octagon, we use",,1,length,90,16,0.3447,The shape of the sign outside Bob's Burger Barn is a regular octagon. How many degrees are in the measure of an interior angle of this sign?
+granite4.1:8b,baseline,high_school_mathematics/11,high_school_mathematics,2,"To find the measure of an interior angle of a regular octagon, we use",,1,length,83,16,0.3466,The shape of the sign outside Bob's Burger Barn is a regular octagon. How many degrees are in the measure of an interior angle of this sign?
+granite4.1:8b,baseline,high_school_mathematics/77,high_school_mathematics,1,"The probability that the draws alternate colors is calculated as follows:
+
+1. **Total",,1,length,107,16,0.3548,"A box contains 4 white balls and 4 black balls. I draw them out of the box, one at a time. What is the probability that all of my draws alternate colors?"
+granite4.1:8b,expert,high_school_mathematics/77,high_school_mathematics,2,"To solve this problem, we need to calculate the probability that the sequence of draws",,1,length,114,16,0.3558,"A box contains 4 white balls and 4 black balls. I draw them out of the box, one at a time. What is the probability that all of my draws alternate colors?"
+granite4.1:8b,expert,high_school_mathematics/82,high_school_mathematics,1,"To determine the number of diagonals in a polygon, we use the formula:
+
+",,1,length,70,16,0.339,How many diagonals are in a regular octagon?
+granite4.1:8b,baseline,high_school_mathematics/82,high_school_mathematics,2,"To find the number of diagonals in a polygon, we use the formula:
+
+",,1,length,63,16,0.3381,How many diagonals are in a regular octagon?
+granite4.1:8b,baseline,high_school_mathematics/58,high_school_mathematics,1,"**Step‑by‑step solution**
+
+1. **Count the integers divisible by",,1,length,117,16,0.3609,"What is the probability that a randomly selected integer in the set $$\{1,2,3,\ldots,100\}$$ is divisible by 2 and not divisible by 3? Express your answer as a common fraction."
+granite4.1:8b,expert,high_school_mathematics/58,high_school_mathematics,2,"To solve this problem, we need to determine the probability that a randomly selected integer",,1,length,124,16,0.3618,"What is the probability that a randomly selected integer in the set $$\{1,2,3,\ldots,100\}$$ is divisible by 2 and not divisible by 3? Express your answer as a common fraction."
+granite4.1:8b,expert,high_school_mathematics/37,high_school_mathematics,1,"**Step‑by‑step solution**
+
+We are given three equations for positive numbers",,1,length,113,16,0.3568,"Suppose $a$, $b,$ and $c$ are positive numbers satisfying $a^2/b = 1, b^2/c = 2, c^2/a = 3$. Find $a$."
+granite4.1:8b,baseline,high_school_mathematics/37,high_school_mathematics,2,"To solve the problem, we start with the given equations:
+
+1. \(\",,1,length,106,16,0.3554,"Suppose $a$, $b,$ and $c$ are positive numbers satisfying $a^2/b = 1, b^2/c = 2, c^2/a = 3$. Find $a$."
+granite4.1:8b,baseline,high_school_mathematics/96,high_school_mathematics,1,"To solve this problem, we need to count the number of ways John can choose",,1,length,102,16,0.3534,"John has 12 marbles of different colors, including one red, one green, and one blue marble. In how many ways can he choose 4 marbles, if exactly one of the chosen marbles is red, green, or blue?"
+granite4.1:8b,expert,high_school_mathematics/96,high_school_mathematics,2,"To solve this problem, we need to count the number of ways John can choose",,1,length,109,16,0.3557,"John has 12 marbles of different colors, including one red, one green, and one blue marble. In how many ways can he choose 4 marbles, if exactly one of the chosen marbles is red, green, or blue?"
+granite4.1:8b,expert,high_school_mathematics/90,high_school_mathematics,1,To solve the expression \(\frac{-\frac{18}{7}}{-,,1,length,100,16,0.3532,What is $$\frac{-\frac{18}{7}}{-\frac{6}{5}}?$$
+granite4.1:8b,baseline,high_school_mathematics/90,high_school_mathematics,2,To solve the expression \(\frac{-\frac{18}{7}}{-,,1,length,93,16,0.3486,What is $$\frac{-\frac{18}{7}}{-\frac{6}{5}}?$$
+granite4.1:8b,baseline,high_school_mathematics/85,high_school_mathematics,1,"To solve the problem, we need to identify the prime numbers between 100 and",,1,length,80,16,0.3462,"Find the sum of the primes between 100 and 200, inclusive, that are 1 or 2 more than a perfect square."
+granite4.1:8b,expert,high_school_mathematics/85,high_school_mathematics,2,"To solve this problem, we need to identify the prime numbers between 100 and",,1,length,87,16,0.3444,"Find the sum of the primes between 100 and 200, inclusive, that are 1 or 2 more than a perfect square."
+granite4.1:8b,expert,high_school_mathematics/47,high_school_mathematics,1,To determine the value of \( a \) such that the line \( x +,,1,length,107,16,0.3531,The graph of the equation $x + 2y + 3 = 0$ is perpendicular to the graph of the equation $ax + 2y + 3 = 0$. What is the value of $a$?
+granite4.1:8b,baseline,high_school_mathematics/47,high_school_mathematics,2,To determine the value of \( a \) such that the line \( x +,,1,length,100,16,0.3568,The graph of the equation $x + 2y + 3 = 0$ is perpendicular to the graph of the equation $ax + 2y + 3 = 0$. What is the value of $a$?
+granite4.1:8b,baseline,high_school_physics/93,high_school_physics,1,"To determine the electric field strength due to the given charge distribution, we need to",,1,length,141,16,0.3761,"A spherical charge distribution varies with the radius r by the equation ρ = ar, where ρ is the volume charge density and a is a positive constant. The distribution goes out to a radius R. Which of the following is true of the electric field strength due to this charge distribution at a distance r from the center?"
+granite4.1:8b,expert,high_school_physics/93,high_school_physics,2,"To determine the electric field strength due to the given spherical charge distribution, we need",,1,length,148,16,0.3763,"A spherical charge distribution varies with the radius r by the equation ρ = ar, where ρ is the volume charge density and a is a positive constant. The distribution goes out to a radius R. Which of the following is true of the electric field strength due to this charge distribution at a distance r from the center?"
+granite4.1:8b,expert,high_school_physics/35,high_school_physics,1,"When two waves of the same frequency superimpose, their displacements add according",,1,length,125,16,0.3611,"Two traveling waves of equal frequency, one of amplitude 4 cm and the other of amplitude 6 cm, superimpose in a single medium. Which of the following best describes the displacement, D, of the resultant wave?"
+granite4.1:8b,baseline,high_school_physics/35,high_school_physics,2,"When two waves of the same frequency superimpose, their displacements add according",,1,length,118,16,0.3673,"Two traveling waves of equal frequency, one of amplitude 4 cm and the other of amplitude 6 cm, superimpose in a single medium. Which of the following best describes the displacement, D, of the resultant wave?"
+granite4.1:8b,baseline,high_school_physics/4,high_school_physics,1,"D
+
+Explanation:
+Water has a much higher density (more molecules per unit volume",D,0,length,175,16,0.4022,"A person can stand outside on a cold day for hours without ill effect, but falling into a cold lake can kill a person in a matter of minutes. Which of the following is the primary reason for this phenomenon?"
+granite4.1:8b,expert,high_school_physics/4,high_school_physics,2,"D
+
+Explanation:
+Water has a much higher density (more molecules per unit volume",D,0,length,182,16,0.4041,"A person can stand outside on a cold day for hours without ill effect, but falling into a cold lake can kill a person in a matter of minutes. Which of the following is the primary reason for this phenomenon?"
+granite4.1:8b,expert,high_school_physics/90,high_school_physics,1,"To find the gravitational force between the Earth and the Moon, we use Newton's",,1,length,142,16,0.3747,"The mass of the Earth is 5.97 × 10^24 kg. The Moon, whose center is 3.84 × 10^8 m from the Earth’s center, has mass 7.35 × 10^22 kg. Which of the following is the best estimate of the gravitational force of the Earth on the Moon?"
+granite4.1:8b,baseline,high_school_physics/90,high_school_physics,2,"To find the gravitational force between the Earth and the Moon, we use Newton's",,1,length,135,16,0.3737,"The mass of the Earth is 5.97 × 10^24 kg. The Moon, whose center is 3.84 × 10^8 m from the Earth’s center, has mass 7.35 × 10^22 kg. Which of the following is the best estimate of the gravitational force of the Earth on the Moon?"
+granite4.1:8b,baseline,high_school_physics/74,high_school_physics,1,"B
+
+The electric field \(\mathbf{E}\) produced by a",B,0,length,131,16,0.3719,"Experimenter A uses a very small test charge qo, and experimenter B uses a test charge 2qo to measure an electric field produced by two parallel plates. A finds a field that is"
+granite4.1:8b,expert,high_school_physics/74,high_school_physics,2,"B
+
+The electric field \(\mathbf{E}\) produced by a",B,0,length,138,16,0.3734,"Experimenter A uses a very small test charge qo, and experimenter B uses a test charge 2qo to measure an electric field produced by two parallel plates. A finds a field that is"
+granite4.1:8b,expert,high_school_physics/37,high_school_physics,1,"C
+
+**Explanation:**  
+The rate of heat transfer through a solid rod by",C,0,length,120,16,0.3627,Heat is added to a cylindrical aluminum rod of radius Q and length ℓ. The temperature difference between the two ends of the rod varies from 10°C to 20°C. What geometric factors will influence the rate heat is transferred along the rod?
+granite4.1:8b,baseline,high_school_physics/37,high_school_physics,2,"C
+
+The rate of heat transfer along a cylindrical rod is governed by Fourier's",C,0,length,113,16,0.3634,Heat is added to a cylindrical aluminum rod of radius Q and length ℓ. The temperature difference between the two ends of the rod varies from 10°C to 20°C. What geometric factors will influence the rate heat is transferred along the rod?
+granite4.1:8b,baseline,high_school_physics/34,high_school_physics,1,"To solve this problem, we use the mirror equation and the sign conventions for a",,1,length,98,16,0.356,An object is placed 10 cm in front of a diverging mirror. What is the focal length of the mirror if the image appears 2 cm behind the mirror?
+granite4.1:8b,expert,high_school_physics/34,high_school_physics,2,"To solve this problem, we use the mirror equation and the sign conventions for a",,1,length,105,16,0.3557,An object is placed 10 cm in front of a diverging mirror. What is the focal length of the mirror if the image appears 2 cm behind the mirror?
+granite4.1:8b,expert,high_school_physics/83,high_school_physics,1,"D
+
+Explanation: In a perfectly inelastic collision where two objects stick together,",D,0,length,103,16,0.3528,"A moving 1.5-kg cart collides with and sticks to a 0.5-kg cart which was initially at rest. Immediately after the collision, the carts each have the same ______ as each other."
+granite4.1:8b,baseline,high_school_physics/83,high_school_physics,2,"D
+
+Explanation: In a perfectly inelastic collision where two objects stick together,",D,0,length,96,16,0.3616,"A moving 1.5-kg cart collides with and sticks to a 0.5-kg cart which was initially at rest. Immediately after the collision, the carts each have the same ______ as each other."
+granite4.1:8b,baseline,high_school_physics/65,high_school_physics,1,"To determine the correct answer, let's analyze the situation step by step:
+
+1",,1,length,171,16,0.4032,"Optometrists use a linear scale of lens power, measured in diopters, to prescribe corrective lenses. Sufferers of myopia, or nearsightedness, have difficulty resolving distant objects because the lenses in their eyes are too strong. If a myopic person has a prescription of -5 diopters, what image do her corrective lenses create for distant objects?"
+granite4.1:8b,expert,high_school_physics/65,high_school_physics,2,"To determine the correct answer, let's analyze the situation step by step:
+
+1",,1,length,178,16,0.4051,"Optometrists use a linear scale of lens power, measured in diopters, to prescribe corrective lenses. Sufferers of myopia, or nearsightedness, have difficulty resolving distant objects because the lenses in their eyes are too strong. If a myopic person has a prescription of -5 diopters, what image do her corrective lenses create for distant objects?"
+granite4.1:8b,expert,high_school_physics/73,high_school_physics,1,To determine the percentage of the object's volume that is above the surface of the,,1,length,106,16,0.3582,"An object of volume 2 × 10^-3 m^3 and weight 6 N is placed into a tank of water, where it floats. What percentage of the object's volume is above the surface of the water?"
+granite4.1:8b,baseline,high_school_physics/73,high_school_physics,2,To determine the percentage of the object's volume that is above the surface of the,,1,length,99,16,0.3553,"An object of volume 2 × 10^-3 m^3 and weight 6 N is placed into a tank of water, where it floats. What percentage of the object's volume is above the surface of the water?"
+granite4.1:8b,baseline,high_school_statistics/63,high_school_statistics,1,"To determine the correct conclusion, we need to compare the test statistic \( t =",,1,length,387,16,0.5083,"A farmer who raises hens for egg production wants his eggs to have a mean mass of 56 grams. He is considering the purchase of a different type of hen, so he took a random sample of 18 eggs laid by this type of hen. The distribution of the masses is symmetric and mound-shaped with a mean of 54.1 grams and no outliers. The farmer conducted a t-test to see if there is evidence that the eggs from these hens have a mean mass that is different from 56 g and got a test statistic of t= -1.973. If he uses a 5% significance level, which is the correct conclusion and reason?"
+granite4.1:8b,expert,high_school_statistics/63,high_school_statistics,2,"To determine the correct conclusion, we need to compare the test statistic \( t =",,1,length,394,16,0.554,"A farmer who raises hens for egg production wants his eggs to have a mean mass of 56 grams. He is considering the purchase of a different type of hen, so he took a random sample of 18 eggs laid by this type of hen. The distribution of the masses is symmetric and mound-shaped with a mean of 54.1 grams and no outliers. The farmer conducted a t-test to see if there is evidence that the eggs from these hens have a mean mass that is different from 56 g and got a test statistic of t= -1.973. If he uses a 5% significance level, which is the correct conclusion and reason?"
+granite4.1:8b,expert,high_school_statistics/56,high_school_statistics,1,"To solve this problem, we use the binomial probability formula. The probability that",,1,length,147,16,0.3787,"During the years 1886 through 2000 there were an average of 8.7 tropical cyclones per year, of which an average of 5.1 became hurricanes. Assuming that the probability of any cyclone becoming a hurricane is independent of what happens to any other cyclone, if there are five cyclones in one year, what is the probability that at least three become hurricanes?"
+granite4.1:8b,baseline,high_school_statistics/56,high_school_statistics,2,"To solve this problem, we use the binomial probability formula. The probability \(",,1,length,140,16,0.4016,"During the years 1886 through 2000 there were an average of 8.7 tropical cyclones per year, of which an average of 5.1 became hurricanes. Assuming that the probability of any cyclone becoming a hurricane is independent of what happens to any other cyclone, if there are five cyclones in one year, what is the probability that at least three become hurricanes?"
+granite4.1:8b,baseline,high_school_statistics/25,high_school_statistics,1,To determine the confidence level that between 60% and 68% of the,,1,length,111,16,0.3641,A telephone survey of 400 registered voters showed that 256 had not yet made up their minds 1 month before the election. How sure can we be that between 60% and 68% of the electorate were still undecided at that time?
+granite4.1:8b,expert,high_school_statistics/25,high_school_statistics,2,To determine the confidence level that between 60% and 68% of the,,1,length,118,16,0.3772,A telephone survey of 400 registered voters showed that 256 had not yet made up their minds 1 month before the election. How sure can we be that between 60% and 68% of the electorate were still undecided at that time?
+granite4.1:8b,expert,high_school_statistics/61,high_school_statistics,1,"To solve this problem, we use Bayes' theorem to find the probability that",,1,length,131,16,0.3653,"A test for heartworm in dogs shows a positive result in 96% of dogs that actually have heartworm, and shows a negative result in 98% of dogs with no heartworm. If heartworm actually occurs in 10% of dogs, what is the probability that a randomly selected dog that tested positive for heartworm actually has heartworm?"
+granite4.1:8b,baseline,high_school_statistics/61,high_school_statistics,2,"To solve this problem, we use Bayes' theorem to find the probability that",,1,length,124,16,0.3784,"A test for heartworm in dogs shows a positive result in 96% of dogs that actually have heartworm, and shows a negative result in 98% of dogs with no heartworm. If heartworm actually occurs in 10% of dogs, what is the probability that a randomly selected dog that tested positive for heartworm actually has heartworm?"
+granite4.1:8b,baseline,high_school_statistics/32,high_school_statistics,1,"D
+
+The confidence interval is calculated as \(-0.197 \pm ",D,0,length,215,16,0.4162,"In a random sample of Toyota car owners, 83 out of 112 said they were satisfied with the Toyota front-wheel drive, while in a similar survey of Subaru owners, 76 out of 81 said they were satisfied with the Subaru four-wheel drive. A 90% confidence interval estimate for the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is reported to be -0.197 ± 0.081. Which is a proper conclusion?"
+granite4.1:8b,expert,high_school_statistics/32,high_school_statistics,2,"D
+
+The confidence interval is calculated as \(-0.197 \pm ",D,0,length,222,16,0.42,"In a random sample of Toyota car owners, 83 out of 112 said they were satisfied with the Toyota front-wheel drive, while in a similar survey of Subaru owners, 76 out of 81 said they were satisfied with the Subaru four-wheel drive. A 90% confidence interval estimate for the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is reported to be -0.197 ± 0.081. Which is a proper conclusion?"
+granite4.1:8b,expert,high_school_statistics/8,high_school_statistics,1,"B
+
+The first study is observational because it compares existing groups (those who eat",B,0,length,202,16,0.4149,"In one study on the effect that eating meat products has on weight level, an SRS of 500 subjects who admitted to eating meat at least once a day had their weights compared with those of an independent SRS of 500 people who claimed to be vegetarians. In a second study, an SRS of 500 subjects were served at least one meat meal per day for 6 months, while an independent SRS of 500 others were chosen to receive a strictly vegetarian diet for 6 months, with weights compared after 6 months."
+granite4.1:8b,baseline,high_school_statistics/8,high_school_statistics,2,"B
+
+The first study is observational because it compares existing groups (daily meat-e",B,0,length,195,16,0.4183,"In one study on the effect that eating meat products has on weight level, an SRS of 500 subjects who admitted to eating meat at least once a day had their weights compared with those of an independent SRS of 500 people who claimed to be vegetarians. In a second study, an SRS of 500 subjects were served at least one meat meal per day for 6 months, while an independent SRS of 500 others were chosen to receive a strictly vegetarian diet for 6 months, with weights compared after 6 months."
+granite4.1:8b,baseline,high_school_statistics/3,high_school_statistics,1,"**Step‑by‑step reasoning**
+
+1. **Statement I:**  
+  ",,1,length,146,16,0.3794,"Which of the following statements is (are) true? I. In order to use a  χ2 procedure, the expected value for each cell of a one- or two-way table must be at least 5. II. In order to use χ2 procedures, you must have at least 2 degrees of freedom. III. In a 4 × 2 two-way table, the number of degrees of freedom is 3."
+granite4.1:8b,expert,high_school_statistics/3,high_school_statistics,2,"**Step‑by‑step reasoning**
+
+1. **Statement I:**  
+  ",,1,length,153,16,0.4019,"Which of the following statements is (are) true? I. In order to use a  χ2 procedure, the expected value for each cell of a one- or two-way table must be at least 5. II. In order to use χ2 procedures, you must have at least 2 degrees of freedom. III. In a 4 × 2 two-way table, the number of degrees of freedom is 3."
+granite4.1:8b,expert,high_school_statistics/6,high_school_statistics,1,To find the standard deviation of the total combined weight \( W \) of four,,1,length,128,16,0.3643,"Players in the National Football League weigh, on average, about 248 pounds with a standard deviation of about 47 pounds. If four players are to be selected at random, the expected value of the random variable W, the total combined weight of the four players, is 992 pounds. The standard deviation of Wis approximately"
+granite4.1:8b,baseline,high_school_statistics/6,high_school_statistics,2,To find the standard deviation of the total combined weight \( W \) of four,,1,length,121,16,0.3789,"Players in the National Football League weigh, on average, about 248 pounds with a standard deviation of about 47 pounds. If four players are to be selected at random, the expected value of the random variable W, the total combined weight of the four players, is 992 pounds. The standard deviation of Wis approximately"
+granite4.1:8b,baseline,high_school_statistics/19,high_school_statistics,1,"C
+
+A Type II error occurs when the null hypothesis is not rejected even though",C,0,length,212,16,0.4168,"An assembly line machine is supposed to turn out ball bearings with a diameter of 1.25 centimeters. Each morning the first 30 bearings produced are pulled and measured. If their mean diameter is under 1.23 centimeters or over 1.27 centimeters, the machinery is stopped and an engineer is called to make adjustments before production is resumed. The quality control procedure may be viewed as a hypothesis test with the null hypothesis H0: μ = 1.25 and the alternative hypothesis Ha: μ   1.25. The engineer is asked to make adjustments when the null hypothesis is rejected. In test terminology, what would a Type II error result in?"
+granite4.1:8b,expert,high_school_statistics/19,high_school_statistics,2,"C
+
+A Type II error occurs when the null hypothesis is not rejected even though",C,0,length,219,16,0.4338,"An assembly line machine is supposed to turn out ball bearings with a diameter of 1.25 centimeters. Each morning the first 30 bearings produced are pulled and measured. If their mean diameter is under 1.23 centimeters or over 1.27 centimeters, the machinery is stopped and an engineer is called to make adjustments before production is resumed. The quality control procedure may be viewed as a hypothesis test with the null hypothesis H0: μ = 1.25 and the alternative hypothesis Ha: μ   1.25. The engineer is asked to make adjustments when the null hypothesis is rejected. In test terminology, what would a Type II error result in?"
+granite4.1:8b,expert,high_school_statistics/39,high_school_statistics,1,"D
+
+There is insufficient information to answer this question. The probability of a Type",D,0,length,103,16,0.3572,What is the probability of a Type II error when a hypothesis test is being conducted at the 10% significance level (α = 0.10)?
+granite4.1:8b,baseline,high_school_statistics/39,high_school_statistics,2,"D
+
+There is insufficient information to answer this question. The probability of a Type",D,0,length,96,16,0.3618,What is the probability of a Type II error when a hypothesis test is being conducted at the 10% significance level (α = 0.10)?
+granite4.1:8b,baseline,professional_accounting/67,professional_accounting,1,"C
+
+Explanation:
+An affiliated group, under the Internal Revenue Code, consists of",C,0,length,138,16,0.3706,Rigg Steele and Urco Corps. all accrual-basis calendar-year C corporations have only voting common stock outstanding. Rigg owns 85 percent of Steele and 40 percent of Urco. Steele owns 50 percent of Urco. Which group of corporations qualifies as an affiliated group and may join in the filing of a consolidated federal income tax return?
+granite4.1:8b,expert,professional_accounting/67,professional_accounting,2,"C
+
+**Explanation:**
+
+To determine whether a group of corporations qualifies as an",C,0,length,145,16,0.3991,Rigg Steele and Urco Corps. all accrual-basis calendar-year C corporations have only voting common stock outstanding. Rigg owns 85 percent of Steele and 40 percent of Urco. Steele owns 50 percent of Urco. Which group of corporations qualifies as an affiliated group and may join in the filing of a consolidated federal income tax return?
+granite4.1:8b,expert,professional_accounting/89,professional_accounting,1,"C
+
+The characteristic that differentiates the information in the statistical tables from the financial",C,0,length,92,16,0.3487,Which characteristic of information in the statistical tables included in a comprehensive annual financial report differentiates it from information contained in the financial statements? Data covering financial trends Fiscal years
+granite4.1:8b,baseline,professional_accounting/89,professional_accounting,2,"C
+
+The characteristic that differentiates the information in the statistical tables from the financial",C,0,length,85,16,0.3483,Which characteristic of information in the statistical tables included in a comprehensive annual financial report differentiates it from information contained in the financial statements? Data covering financial trends Fiscal years
+granite4.1:8b,baseline,professional_accounting/3,professional_accounting,1,"C
+
+Explanation: Under the modified approach, the cost of capital assets like roads",C,0,length,121,16,0.3616,Large City does not use the modified approach to account for roads. At the beginning of the current year the city spent $800000 on new roads. The roads have a 20-year useful life. What amount should Large City report as an expense related to the new roads in the statement of activities for the current year?
+granite4.1:8b,expert,professional_accounting/3,professional_accounting,2,"To determine the correct answer, we need to apply the modified approach to capital projects",,1,length,128,16,0.3656,Large City does not use the modified approach to account for roads. At the beginning of the current year the city spent $800000 on new roads. The roads have a 20-year useful life. What amount should Large City report as an expense related to the new roads in the statement of activities for the current year?
+granite4.1:8b,expert,professional_accounting/82,professional_accounting,1,"To find Felton Farm Supplies, Inc.'s sales, we can use the",,1,length,109,16,0.3556,"Felton Farm Supplies, Inc., has an 8 percent return on total assets of $300,000 and a net profit margin of 5 percent. What are its sales?"
+granite4.1:8b,baseline,professional_accounting/82,professional_accounting,2,"To find the sales, we can use the relationship between Return on Total Assets (",,1,length,102,16,0.3559,"Felton Farm Supplies, Inc., has an 8 percent return on total assets of $300,000 and a net profit margin of 5 percent. What are its sales?"
+granite4.1:8b,baseline,professional_accounting/37,professional_accounting,1,To determine the correct amount of salaries expense to report for the month ended June ,,1,length,153,16,0.3769,"Lind Co.'s salaries expense of $10,000 is paid every other Friday for the 10 workdays then ending. Lind's employees do not work on Saturdays and Sundays. The last payroll was paid on June 18. On Wednesday, June 30, the month-end balance in the salaries expense account before accruals was $14,000. What amount should Lind report as salaries expense in its income statement for the month ended June 30?"
+granite4.1:8b,expert,professional_accounting/37,professional_accounting,2,To determine the correct amount of salaries expense to report for the month ended June ,,1,length,160,16,0.3778,"Lind Co.'s salaries expense of $10,000 is paid every other Friday for the 10 workdays then ending. Lind's employees do not work on Saturdays and Sundays. The last payroll was paid on June 18. On Wednesday, June 30, the month-end balance in the salaries expense account before accruals was $14,000. What amount should Lind report as salaries expense in its income statement for the month ended June 30?"
+granite4.1:8b,expert,professional_accounting/42,professional_accounting,1,"To find the ending accounts receivable balance, we can use the formula for the",,1,length,121,16,0.3674,"Kanji Company had sales last year of $265 million, including cash sales of $25 million. If its average collection period was 36 days, its ending accounts receivable balance is closest to . (Assume a 365-day year.)"
+granite4.1:8b,baseline,professional_accounting/42,professional_accounting,2,"To find the ending accounts receivable balance, we can use the formula for the",,1,length,114,16,0.3717,"Kanji Company had sales last year of $265 million, including cash sales of $25 million. If its average collection period was 36 days, its ending accounts receivable balance is closest to . (Assume a 365-day year.)"
+granite4.1:8b,baseline,professional_accounting/47,professional_accounting,1,B,B,0,stop,141,2,0.1038,In the statement of activities for a governmental entity revenues such as charges for building permits garbage collection and dog licenses are reported as which of the following?
+granite4.1:8b,expert,professional_accounting/47,professional_accounting,2,"B
+
+Explanation: In the statement of activities for a governmental entity, revenues such",B,0,length,148,16,0.3759,In the statement of activities for a governmental entity revenues such as charges for building permits garbage collection and dog licenses are reported as which of the following?
+granite4.1:8b,expert,professional_accounting/50,professional_accounting,1,"To determine the intrinsic value of the call option at the time of initial investment,",,1,length,128,16,0.3652,"Smythe Co. invested $200 in a call option for 100 shares of Gin Co. $.50 par common stock, when the market price was $10 per share. The option expired in three months and had an exercise price of $9 per share. What was the intrinsic value of the call option at the time of initial investment?"
+granite4.1:8b,baseline,professional_accounting/50,professional_accounting,2,"To determine the intrinsic value of the call option at the time of initial investment,",,1,length,121,16,0.3791,"Smythe Co. invested $200 in a call option for 100 shares of Gin Co. $.50 par common stock, when the market price was $10 per share. The option expired in three months and had an exercise price of $9 per share. What was the intrinsic value of the call option at the time of initial investment?"
+granite4.1:8b,baseline,professional_accounting/59,professional_accounting,1,"C
+
+The implied warranty of fitness for a particular purpose arises when the seller knows",C,0,length,176,16,0.3986,"Under the Sales Article of the UCC, which of the following circumstances best describes how the implied warranty of fitness for a particular purpose arises in a sale of goods transaction?"
+granite4.1:8b,expert,professional_accounting/59,professional_accounting,2,"C
+
+The implied warranty of fitness for a particular purpose arises when the seller knows",C,0,length,183,16,0.4182,"Under the Sales Article of the UCC, which of the following circumstances best describes how the implied warranty of fitness for a particular purpose arises in a sale of goods transaction?"
+granite4.1:8b,expert,professional_accounting/55,professional_accounting,1,"C
+
+The accountant should add a separate paragraph to the report disclosing the departure from",C,0,length,225,16,0.4174,During an engagement to compile the financial statements of a nonissuer an accountant becomes aware that management had stated land at appraised value and that if GAAP had been followed both the land account and stockholders' equity would have been decreased by $1 million a material amount. The accountant decides to modify the standard compilation report because management will not revise the financial statements. Under these circumstances the accountant should
+granite4.1:8b,baseline,professional_accounting/55,professional_accounting,2,"C
+
+The accountant should add a separate paragraph to the report disclosing the departure from",C,0,length,218,16,0.4319,During an engagement to compile the financial statements of a nonissuer an accountant becomes aware that management had stated land at appraised value and that if GAAP had been followed both the land account and stockholders' equity would have been decreased by $1 million a material amount. The accountant decides to modify the standard compilation report because management will not revise the financial statements. Under these circumstances the accountant should

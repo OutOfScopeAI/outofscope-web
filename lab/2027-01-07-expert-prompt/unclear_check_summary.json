@@ -1,0 +1,33 @@
+{
+  "questions": 100,
+  "output_limited": false,
+  "models": {
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "seconds_per_answer": 0.1799,
+      "baseline": {
+        "answers": 100,
+        "unclear": 63,
+        "unclear_percent": 63.0
+      },
+      "expert": {
+        "answers": 100,
+        "unclear": 72,
+        "unclear_percent": 72.0
+      }
+    },
+    "granite4.1:8b": {
+      "seconds_per_answer": 0.3568,
+      "baseline": {
+        "answers": 100,
+        "unclear": 62,
+        "unclear_percent": 62.0
+      },
+      "expert": {
+        "answers": 100,
+        "unclear": 68,
+        "unclear_percent": 68.0
+      }
+    }
+  },
+  "above_limit": true
+}
