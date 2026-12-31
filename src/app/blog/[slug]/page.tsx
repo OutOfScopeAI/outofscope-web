@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
+import remarkGfm from "remark-gfm";
 import Tweet from "@/components/Tweet";
 import Feedback from "@/components/Feedback";
 import Header from "@/components/Header";
@@ -44,7 +45,11 @@ export default async function BlogPost({ params }: Props) {
           <p className="byline">
             By Out of Scope AI Labs, <time dateTime={post.date}>{formatDate(post.date)}</time>
           </p>
-          <MDXRemote source={post.content} components={{ Tweet }} />
+          <MDXRemote
+            source={post.content}
+            components={{ Tweet }}
+            options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+          />
           <Feedback slug={post.slug} title={post.title} />
         </article>
       </main>
