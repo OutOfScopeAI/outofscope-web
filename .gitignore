@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private: has its own repo, see CLAUDE.md
+/logs/
+
+# lab: keep code and results, not models
+lab/**/.venv/
+lab/**/__pycache__/
+lab/**/models/
+*.gguf
+*.safetensors
+.claude/settings.local.json
