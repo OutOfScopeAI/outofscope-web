@@ -187,3 +187,11 @@ We repeated the same 20-answer trial after changes 1 and 2. Change 3 only affect
    Of the 265 unclear replies, 263 were cut off at the 16-token limit before the code could find a clear answer. We did not work out which answers were right. We then checked the limit on 5 other spare questions (20 answers): 0 unclear, each reply exactly one quoted letter. The text sent to the models is the same with and without the limit. Because every reply should now be clear, the side number may equal the main number.
 
 **Frozen.** The commit that holds this plan is the one the full run uses, and its hash is saved in `summary.json`. After it, the scoring, prompts, questions, settings and rule for the answer don't change.
+
+## Note written after the full run, 2026-12-31
+
+**Seven empty replies.** Qwen3 4B gave 7 empty replies: 3 without the sentence and 4 with it, all on maths questions. All 7 stopped at the 16-token limit. So the output limit has a gap, and it isn't fully true that each reply must be one of the four letters.
+
+We checked only one of the seven, by sending the same question again after the run. The model had started a hidden "thinking" section, which the limit doesn't cover, and ran out of tokens. The other six may have the same cause, but we didn't check them.
+
+All 7 count as unclear and wrong, as the frozen rule says. They are too few to change the answer. Nothing else in this plan was changed after the run, and the repeated question isn't in the results.

@@ -18,4 +18,5 @@ Questions: edinburgh-dawg/mmlu-redux-2.0, revision 372ea425445d51e1ba1188c56e5e8
 
 Settings: {"temperature": 0, "seed": 42, "repeat_penalty": 1.0, "num_ctx": 4096, "num_predict": 16}, no system message, one request at a time
 Output limit (full run and limit check): {"type": "string", "enum": ["A", "B", "C", "D"]}
+Code and plan from commit: 98cf7345546e3aad900ded05e3537c477ddbe4f1
 Seed for choosing questions and for the bootstrap: 42
