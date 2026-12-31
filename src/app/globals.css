@@ -70,6 +70,9 @@ a:hover{ text-decoration-thickness: 2px; }
 .prose hr{ height: 1px; margin: 40px 0; border: 0; background: var(--rule); }
 .prose blockquote{ margin: 1.6em 0; padding: 0 0 0 20px; border-left: 6px solid var(--purple); }
 .prose img{ display: block; max-width: 100%; height: auto; margin: 1.6em 0 0.6em; }
+.prose .lead{ margin: 28px 0 20px; }
+.prose .lead img{ margin: 0; }
+.prose .lead figcaption{ margin-top: 10px; font: 400 16px/1.4 var(--sans); color: var(--soft); }
 .prose a{ color: var(--purple); }
 .prose table{ display: block; overflow-x: auto; border-collapse: collapse; margin: 1.6em 0; font: 400 17px/1.4 var(--sans); }
 .prose th, .prose td{ padding: 10px 20px 10px 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }

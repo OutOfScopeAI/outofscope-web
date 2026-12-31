@@ -4,6 +4,9 @@ import matter from "gray-matter";
 import { TOPICS, isTopic, type TopicKey } from "@/lib/topics";
 
 const CONTENT_PATH = path.join(process.cwd(), "content", "blog");
+const IMAGE_PATH = path.join(process.cwd(), "public", "images");
+
+export type PostImage = { src: string; alt: string; caption?: string; width: number; height: number };
 
 export type Post = {
   slug: string;
@@ -11,6 +14,7 @@ export type Post = {
   description: string;
   date: string; // YYYY-MM-DD
   topic: TopicKey;
+  image?: PostImage;
   content: string;
 };
 
@@ -19,6 +23,26 @@ function toISODate(value: unknown, file: string): string {
   const d = value instanceof Date ? value : new Date(String(value ?? ""));
   if (Number.isNaN(d.getTime())) throw new Error(`${file}: missing or invalid "date"`);
   return d.toISOString().slice(0, 10);
+}
+
+/** Optional main image: "image" (a PNG in /images/), "imageAlt" and "imageCaption". */
+function toImage(data: Record<string, unknown>, file: string): PostImage | undefined {
+  if (!data.image) return undefined;
+  const src = String(data.image);
+  if (path.posix.dirname(src) !== "/images") throw new Error(`${file}: "image" must be in /images/`);
+  if (!data.imageAlt) throw new Error(`${file}: "image" needs "imageAlt"`);
+
+  const png = fs.readFileSync(path.join(IMAGE_PATH, path.basename(src)));
+  if (png.toString("latin1", 1, 4) !== "PNG") throw new Error(`${file}: "image" must be a PNG`);
+
+  return {
+    src,
+    alt: String(data.imageAlt),
+    caption: data.imageCaption ? String(data.imageCaption) : undefined,
+    // A PNG keeps its size at a fixed place at the start of the file.
+    width: png.readUInt32BE(16),
+    height: png.readUInt32BE(20),
+  };
 }
 
 /** Published posts, newest first. Drafts (published: false) never leave this function. */
@@ -40,6 +64,7 @@ export function getPosts(): Post[] {
           description: String(data.description ?? ""),
           date: toISODate(data.date, file),
           topic: data.category,
+          image: toImage(data, file),
           content,
         },
       ];
