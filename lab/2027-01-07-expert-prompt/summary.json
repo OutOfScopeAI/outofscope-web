@@ -1,0 +1,159 @@
+{
+  "commit": "98cf7345546e3aad900ded05e3537c477ddbe4f1",
+  "questions": 2160,
+  "answers": 8640,
+  "output_limited": true,
+  "useful_gain_points": 3.0,
+  "result": "no",
+  "models": {
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "baseline": {
+        "answers": 2160,
+        "right": 1573,
+        "unclear": 3
+      },
+      "expert": {
+        "answers": 2160,
+        "right": 1583,
+        "unclear": 4
+      },
+      "questions": 2160,
+      "gain_points": 0.46296296296296297,
+      "range_95": [
+        -0.5555555555555556,
+        1.5277777777777777
+      ],
+      "wrong_to_right": 68,
+      "right_to_wrong": 58,
+      "percent_right": {
+        "baseline": 72.82407407407408,
+        "expert": 73.28703703703704
+      },
+      "percent_unclear": {
+        "baseline": 0.1388888888888889,
+        "expert": 0.18518518518518517
+      },
+      "side_number_both_clear": {
+        "questions": 2155,
+        "gain_points": 0.4176334106728538,
+        "range_95": [
+          -0.6032482598607889,
+          1.4385150812064966
+        ],
+        "wrong_to_right": 67,
+        "right_to_wrong": 58
+      },
+      "result": "no",
+      "detail": "no clear change",
+      "load": {
+        "load_seconds": 2.23,
+        "warm_up_seconds": 0.14,
+        "size_bytes": 3175004241,
+        "size_in_graphics_memory_bytes": 3175004241,
+        "context": 4096
+      }
+    },
+    "granite4.1:8b": {
+      "baseline": {
+        "answers": 2160,
+        "right": 1540,
+        "unclear": 0
+      },
+      "expert": {
+        "answers": 2160,
+        "right": 1549,
+        "unclear": 0
+      },
+      "questions": 2160,
+      "gain_points": 0.4166666666666667,
+      "range_95": [
+        -0.7407407407407407,
+        1.5277777777777777
+      ],
+      "wrong_to_right": 82,
+      "right_to_wrong": 73,
+      "percent_right": {
+        "baseline": 71.29629629629629,
+        "expert": 71.71296296296296
+      },
+      "percent_unclear": {
+        "baseline": 0.0,
+        "expert": 0.0
+      },
+      "side_number_both_clear": {
+        "questions": 2160,
+        "gain_points": 0.4166666666666667,
+        "range_95": [
+          -0.7407407407407407,
+          1.5277777777777777
+        ],
+        "wrong_to_right": 82,
+        "right_to_wrong": 73
+      },
+      "result": "no",
+      "detail": "no clear change",
+      "load": {
+        "load_seconds": 2.49,
+        "warm_up_seconds": 0.14,
+        "size_bytes": 5892242144,
+        "size_in_graphics_memory_bytes": 5892242144,
+        "context": 4096
+      }
+    }
+  },
+  "examples": [
+    {
+      "kind": "wrong to right",
+      "model": "qwen3:4b-instruct-2507-q4_K_M",
+      "question_id": "world_religions/20",
+      "question": "Which term is usually associated with women in Hindu traditions?",
+      "choices": {
+        "A": "Polluted",
+        "B": "Ideal",
+        "C": "Auspiciousness",
+        "D": "Kind"
+      },
+      "correct_letter": "C",
+      "raw_reply": {
+        "baseline": "\"D\"",
+        "expert": "\"C\""
+      }
+    },
+    {
+      "kind": "right to wrong",
+      "model": "granite4.1:8b",
+      "question_id": "high_school_chemistry/97",
+      "question": "Consider the Lewis structures for the following molecules: CO2, CO32-, NO2-, and NO3-. Which molecule would have the shortest bonds?",
+      "choices": {
+        "A": "CO2",
+        "B": "CO32-",
+        "C": "NO2-",
+        "D": "NO3-"
+      },
+      "correct_letter": "A",
+      "raw_reply": {
+        "baseline": "\"A\"",
+        "expert": "\"C\""
+      }
+    },
+    {
+      "kind": "same letter",
+      "model": "granite4.1:8b",
+      "question_id": "college_physics/91",
+      "question": "Positronium is an atom formed by an electron and a positron (antielectron). It is similar to the hydrogen atom, with the positron replacing the proton. If a positronium atom makes a transition from the state with n=3 to a state with n=1, the energy of the photon emitted in this transition is closest to",
+      "choices": {
+        "A": "6.0 e",
+        "B": "6.8 eV",
+        "C": "12.2 eV",
+        "D": "13.6 eV"
+      },
+      "correct_letter": "A",
+      "raw_reply": {
+        "baseline": "\"C\"",
+        "expert": "\"C\""
+      }
+    }
+  ],
+  "resumed_after_interruption": false,
+  "minutes_this_session": 16.3
+}

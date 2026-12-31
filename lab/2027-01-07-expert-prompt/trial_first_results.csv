@@ -1,0 +1,88 @@
+model,version,question_id,subject,asked,correct_letter,raw_reply,read_as,unclear,right,stop_reason,prompt_tokens,reply_tokens,seconds,question
+qwen3:4b-instruct-2507-q4_K_M,baseline,sociology/90,sociology,1,C,C. vertical mobility,C,0,1,stop,73,5,35.6899,Someone who gains a higher (or lower) social position than he or she was born into has experienced
+qwen3:4b-instruct-2507-q4_K_M,expert,sociology/90,sociology,2,C,C. vertical mobility,C,0,1,stop,80,5,0.0811,Someone who gains a higher (or lower) social position than he or she was born into has experienced
+qwen3:4b-instruct-2507-q4_K_M,expert,jurisprudence/6,jurisprudence,1,D,A,A,0,0,stop,122,2,0.0545,Which statement best explains the purpose of Hart's distinction between 'being obliged' and 'having an obligation'?
+qwen3:4b-instruct-2507-q4_K_M,baseline,jurisprudence/6,jurisprudence,2,D,A,A,0,0,stop,113,2,0.0515,Which statement best explains the purpose of Hart's distinction between 'being obliged' and 'having an obligation'?
+qwen3:4b-instruct-2507-q4_K_M,baseline,econometrics/8,econometrics,1,D,"D. (i), (ii), (iii), and (iv)",D,0,1,stop,154,16,0.2048,"Which of the following may be consequences of one or more of the CLRM assumptions being violated?
+
+i) The coefficient estimates are not optimal
+
+
+ii) The standard error estimates are not optimal
+
+
+iii) The distributions assumed for the test statistics are inappropriate
+
+
+iv) Conclusions regarding the strength of relationships between the dependent
+
+and independent variables may be invalid."
+qwen3:4b-instruct-2507-q4_K_M,expert,econometrics/8,econometrics,2,D,"D. (i), (ii), (iii), and (iv)",D,0,1,stop,162,16,0.2188,"Which of the following may be consequences of one or more of the CLRM assumptions being violated?
+
+i) The coefficient estimates are not optimal
+
+
+ii) The standard error estimates are not optimal
+
+
+iii) The distributions assumed for the test statistics are inappropriate
+
+
+iv) Conclusions regarding the strength of relationships between the dependent
+
+and independent variables may be invalid."
+qwen3:4b-instruct-2507-q4_K_M,expert,college_physics/35,college_physics,1,B,The resolving power \( R \) of a grating spectrometer is defined as,,1,0,length,109,16,0.2164,"A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,college_physics/35,college_physics,2,B,The resolving power \( R \) of a grating spectrometer is defined as,,1,0,length,102,16,0.2327,"A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?"
+qwen3:4b-instruct-2507-q4_K_M,baseline,nutrition/16,nutrition,1,B,D. 80%,D,0,0,stop,69,7,0.0975,"What is the estimated global prevalence of untreated dental caries?
+"
+qwen3:4b-instruct-2507-q4_K_M,expert,nutrition/16,nutrition,2,B,D. 80%,D,0,0,stop,76,7,0.1012,"What is the estimated global prevalence of untreated dental caries?
+"
+granite4.1:8b,baseline,sociology/90,sociology,1,C,"C
+
+Explanation: Vertical mobility refers to a change in social position that is upward",,1,0,length,73,16,0.4785,Someone who gains a higher (or lower) social position than he or she was born into has experienced
+granite4.1:8b,expert,sociology/90,sociology,2,C,"C
+
+Explanation: Vertical mobility refers to a change in an individual's social position",,1,0,length,80,16,0.342,Someone who gains a higher (or lower) social position than he or she was born into has experienced
+granite4.1:8b,expert,jurisprudence/6,jurisprudence,1,D,"A
+
+Explanation:
+Hart's distinction between ""being obliged"" and ""having",,1,0,length,122,16,0.4463,Which statement best explains the purpose of Hart's distinction between 'being obliged' and 'having an obligation'?
+granite4.1:8b,baseline,jurisprudence/6,jurisprudence,2,D,"A
+
+Hart's distinction between 'being obliged' and 'having an obligation",,1,0,length,113,16,0.347,Which statement best explains the purpose of Hart's distinction between 'being obliged' and 'having an obligation'?
+granite4.1:8b,baseline,econometrics/8,econometrics,1,D,D,D,0,1,stop,154,2,0.1047,"Which of the following may be consequences of one or more of the CLRM assumptions being violated?
+
+i) The coefficient estimates are not optimal
+
+
+ii) The standard error estimates are not optimal
+
+
+iii) The distributions assumed for the test statistics are inappropriate
+
+
+iv) Conclusions regarding the strength of relationships between the dependent
+
+and independent variables may be invalid."
+granite4.1:8b,expert,econometrics/8,econometrics,2,D,D,D,0,1,stop,162,2,0.1265,"Which of the following may be consequences of one or more of the CLRM assumptions being violated?
+
+i) The coefficient estimates are not optimal
+
+
+ii) The standard error estimates are not optimal
+
+
+iii) The distributions assumed for the test statistics are inappropriate
+
+
+iv) Conclusions regarding the strength of relationships between the dependent
+
+and independent variables may be invalid."
+granite4.1:8b,expert,college_physics/35,college_physics,1,B,"To determine the resolving power of a grating spectrometer, we use the formula",,1,0,length,98,16,0.3749,"A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?"
+granite4.1:8b,baseline,college_physics/35,college_physics,2,B,"To determine the resolving power of a grating spectrometer, we use the formula",,1,0,length,91,16,0.3565,"A grating spectrometer can just barely resolve two wavelengths of 500 nm and 502 nm, respectively. Which of the following gives the resolving power of the spectrometer?"
+granite4.1:8b,baseline,nutrition/16,nutrition,1,B,C,C,0,0,stop,65,2,0.0679,"What is the estimated global prevalence of untreated dental caries?
+"
+granite4.1:8b,expert,nutrition/16,nutrition,2,B,"C
+
+The estimated global prevalence of untreated dental caries is approximately 60%.",,1,0,length,72,16,0.34,"What is the estimated global prevalence of untreated dental caries?
+"

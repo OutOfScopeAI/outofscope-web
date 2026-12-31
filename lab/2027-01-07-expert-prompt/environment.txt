@@ -1,0 +1,22 @@
+Graphics card, driver, memory: NVIDIA GeForce RTX 5060 Laptop GPU, 620.85.02, 8151 MiB
+System: Ubuntu 26.04.1 LTS, Linux 7.0.0-56-generic
+Python: 3.14.4
+pyarrow: 27.0.0
+Ollama: 0.40.26
+
+Model: qwen3:4b-instruct-2507-q4_K_M
+  digest: sha256:0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0
+  weights: 4.0B, Q4_K_M
+  license: Apache 2.0, original Qwen/Qwen3-4B-Instruct-2507
+Model: granite4.1:8b
+  digest: sha256:444af1c4b2fedd6b54041aca558e7300b0b3d5c0468c44619126240323ba2852
+  weights: 8.8B, Q4_K_M
+  license: Apache 2.0, original ibm-granite/granite-4.1-8b
+
+Questions: edinburgh-dawg/mmlu-redux-2.0, revision 372ea425445d51e1ba1188c56e5e893f8138621f, CC BY 4.0
+  sha256 of the 54 subject files joined in order: a8ccabe8a0c64dab6ef7c7d69d143f142cb5b0e18e5c6721b9d978099f3eb3b1
+
+Settings: {"temperature": 0, "seed": 42, "repeat_penalty": 1.0, "num_ctx": 4096, "num_predict": 16}, no system message, one request at a time
+Output limit (full run and limit check): {"type": "string", "enum": ["A", "B", "C", "D"]}
+Code and plan from commit: 98cf7345546e3aad900ded05e3537c477ddbe4f1
+Seed for choosing questions and for the bootstrap: 42

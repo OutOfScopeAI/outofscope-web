@@ -1,0 +1,59 @@
+{
+  "method": "95% range of each bar: bootstrap of the questions within each subject, 10,000 redraws, seed 42",
+  "models": {
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "baseline": {
+        "questions": 2160,
+        "right": 1573,
+        "percent_right": 72.82407407407408,
+        "range_95": [
+          71.01851851851852,
+          74.58333333333333
+        ]
+      },
+      "expert": {
+        "questions": 2160,
+        "right": 1583,
+        "percent_right": 73.28703703703704,
+        "range_95": [
+          71.52777777777777,
+          75.04629629629629
+        ]
+      },
+      "difference_from_summary": {
+        "gain_points": 0.46296296296296297,
+        "range_95": [
+          -0.5555555555555556,
+          1.5277777777777777
+        ]
+      }
+    },
+    "granite4.1:8b": {
+      "baseline": {
+        "questions": 2160,
+        "right": 1540,
+        "percent_right": 71.29629629629629,
+        "range_95": [
+          69.49074074074075,
+          73.10185185185185
+        ]
+      },
+      "expert": {
+        "questions": 2160,
+        "right": 1549,
+        "percent_right": 71.71296296296296,
+        "range_95": [
+          69.86111111111111,
+          73.51851851851852
+        ]
+      },
+      "difference_from_summary": {
+        "gain_points": 0.4166666666666667,
+        "range_95": [
+          -0.7407407407407407,
+          1.5277777777777777
+        ]
+      }
+    }
+  }
+}
