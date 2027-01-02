@@ -13,14 +13,14 @@ OOS Labs tries AI models and ideas, measures what happens, and explains it to pe
 | Sunday 11:00 | News goes live | Owner merges |
 | Monday | Test runs on the owner's computer | Tester |
 | Tuesday | Article, charts and social texts, then the check | Writer, Checker |
-| Tuesday | Draft of Wednesday's news, for approval | Scout, Owner |
-| Wednesday 11:00 | News goes live. Owner reads the test article | Owner merges |
+| Wednesday | Read the test article | Owner |
 | Thursday 11:00 | Test article goes live, short posts on LinkedIn and X | Owner merges and posts |
 | Friday | Save the week's numbers | Owner, Claude |
 
 ## News
 
-- Published on Wednesday and Sunday at 11:00. Draft sent the day before.
+- Once a week: draft on Saturday, published on Sunday at 11:00. It covers the last 7 days.
+- The focus is open models and running AI yourself, with at most one big general story.
 - Written only after the owner says yes.
 - One main story and up to 4 short ones. At most 3 minutes to read.
 

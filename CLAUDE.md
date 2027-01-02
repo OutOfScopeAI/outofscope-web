@@ -34,7 +34,7 @@ This repo holds the website outofscope.ai (Next.js, deployed by Vercel from `mai
 
 | Command | When |
 |---|---|
-| `/news-draft` | Tuesday and Saturday |
+| `/news-draft` | Saturday |
 | `/news-write <date>` | After the owner approves the draft |
 | `/ideas` | Saturday |
 | `/test <idea>` | After the owner picks an idea |
