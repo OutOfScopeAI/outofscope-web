@@ -40,3 +40,7 @@ Each question is asked once. No retries, and no changes after seeing the answers
 - Question 2: pass. It names overwatering, says to let the soil dry, and has two sentences.
 - **The speed is not a fair measure of Marlin-4B.** The graphics card was stuck in a low-power state, with a power limit of 10 watts instead of its normal 45. We checked this after the run because the speed looked wrong. Another 4B model was about as slow. `speed_check.py` and `speed-check.json` show it. We didn't change any setting and didn't ask the two questions again.
 - Two questions say nothing about how often the model is right.
+
+## Second check, later on 2027-01-02
+
+We wanted to ask the two questions again if the graphics card was back to normal. It wasn't: the limit was still 10 watts, and both models were as slow as before (`speed-check-2.json`). So the questions were not asked again, and the article gives no speed. The speed and times in `summary.json` are from the slowed-down card.

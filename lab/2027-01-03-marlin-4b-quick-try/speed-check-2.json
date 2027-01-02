@@ -1,0 +1,17 @@
+{
+  "models": {
+    "hf.co/SimeronAI/Marlin-4B:Q4_K_M": {
+      "tokens_per_second": 3.6,
+      "highest_clock_mhz_while_busy": 180.0,
+      "highest_power_watts_while_busy": 8.23
+    },
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "tokens_per_second": 3.9,
+      "highest_clock_mhz_while_busy": 180.0,
+      "highest_power_watts_while_busy": 8.26
+    }
+  },
+  "card_max_clock_mhz": 3090.0,
+  "power_limit_watts_now": 10.0,
+  "power_limit_watts_default": 45.0
+}

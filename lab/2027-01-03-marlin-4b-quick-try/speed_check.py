@@ -1,9 +1,12 @@
 """Made after run.py, because 3.5 tokens per second looked too slow. See plan.md, "After the run".
 
 Asks Marlin-4B and another 4B model for one short text each, and notes what the graphics card is doing.
+
+Usage: python speed_check.py <name of the new json file>
 """
 import json
 import subprocess
+import sys
 import threading
 import urllib.request
 from pathlib import Path
@@ -24,6 +27,10 @@ def ask(model, reply):
         reply.update(json.load(answer))
 
 
+target = Path(__file__).parent / sys.argv[1]
+if target.exists():
+    raise SystemExit(f"{target.name} exists. Pick another name.")
+
 result = {"models": {}}
 for model in MODELS:
     reply, samples = {}, []
@@ -43,5 +50,5 @@ report = subprocess.run(["nvidia-smi", "-q", "-d", "POWER"], capture_output=True
 for name, key in [("Current Power Limit", "power_limit_watts_now"), ("Default Power Limit", "power_limit_watts_default")]:
     result[key] = float(next(line for line in report.splitlines() if name in line and "N/A" not in line).split(":")[1].split()[0])
 text = json.dumps(result, indent=2) + "\n"
-(Path(__file__).parent / "speed-check.json").write_text(text)
+target.write_text(text)
 print(text)
