@@ -1,0 +1,74 @@
+---
+title: "Some open models are now huge. Which can you run at home?"
+description: "We compared six new open models. Only one fits a normal laptop, and we tried it."
+date: 2027-01-03
+published: true
+category: "this-week"
+---
+
+Six new open models appeared on Hugging Face, a site for sharing AI models, between December 29 and January 1. Only one of them fits a normal laptop.
+
+An open model is one whose files anyone can download and run, under the rules of its license. Parameters are the numbers a model learns in training, and more of them means a bigger download.
+
+## Six models, one that fits
+
+By "normal laptop" we mean one with 16 GB of memory. The last column is our own reading. Sizes are uncompressed, except Marlin's (8.4 GB uncompressed).
+
+| Model | Maker | Size | License | Fits a normal laptop? |
+|---|---|---|---|---|
+| [River-1-Base](https://huggingface.co/riverai-org/River-1-Base) | River | 2.66 trillion parameters, 5,300 GB | River Open Model License | No |
+| [Neo-Flash-Base](https://huggingface.co/arcee-ai/Neo-Flash-Base) | Arcee | 426 billion, 852 GB | OpenMDW-1.1 | No |
+| [Neo-Lite-Base](https://huggingface.co/arcee-ai/Neo-Lite-Base) | Arcee | 206 billion, 413 GB | OpenMDW-1.1 | No |
+| [Agnes 3.1 Pro](https://huggingface.co/Agnes-AI/Agnes-3.1-Pro) | Agnes AI | 198 billion, 396 GB | Qwen Community License 1.0 | No |
+| [Agnes 3.1 Flash](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash) | Agnes AI | 64 billion, 127 GB | Apache-2.0 | No |
+| [Marlin-4B](https://huggingface.co/SimeronAI/Marlin-4B) | SimeronAI | 4.2 billion, 2.7 GB compressed | Apache-2.0 | Yes |
+
+Compressed versions are smaller but can be less accurate. Preyazz [compressed Agnes 3.1 Flash](https://huggingface.co/Preyazz/Agnes-3.1-Flash-GGUF), but even the smallest version is 25 GB.
+
+River and the two Neo models are also base models. They continue a text instead of chatting, and suit people who build their own models.
+
+**Check the license too.** Apache-2.0 lets you use a model for almost anything. [River's license](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE) requires "River" in the name of any released model made with it. The [Agnes 3.1 Pro license](https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/LICENSE) has extra rules for some companies.
+
+## Quick try: Marlin-4B on our laptop
+
+We ran the compressed version, [built on Qwen3.5-4B](https://huggingface.co/SimeronAI/Marlin-4B), in Ollama, a free program for running open models. This is a quick try, not a test: [two questions, asked once](https://github.com/OutOfScopeAI/outofscope-web/tree/e9072c0b670df000f66fa88d27c7beee0ee67dff/lab/2027-01-03-marlin-4b-quick-try).
+
+It worked, using about 3.6 GB of graphics memory. Our laptop is stronger than our "normal" one: 31 GB of memory and an 8 GB graphics card.
+
+It was slow: 3.5 tokens (pieces of words) per second, and 23.5 and 51.8 seconds per answer. Our graphics card was stuck in a low-power state, and another small model was about as slow.
+
+**We asked:** A jacket costs 80 euros. It is 25% off. At the till I also use a voucher for 10 euros. How much do I pay?
+
+> 50 euros
+
+Correct.
+
+**We asked:** My houseplant has yellow leaves and the soil is always wet. What is the most likely cause, and what should I do? Answer in exactly two sentences.
+
+> The most likely cause is overwatering, which suffocates the roots and prevents oxygen uptake. You should stop watering immediately and allow the soil to dry out completely before watering again.
+
+Sensible, in two sentences.
+
+[Its makers say](https://github.com/simeronAI/marlin) the full version of Marlin averages 66% on six tests, against 78% for the larger Gemma 4 12B. We haven't checked those scores.
+
+## Also this week
+
+- **TinyASR turns speech into text on your own device.** Each model is about 31 to 40 MB, [says Telegram Messenger](https://huggingface.co/TelegramMessenger/TinyASR). On December 29 its license [changed to Apache-2.0](https://huggingface.co/TelegramMessenger/TinyASR/commit/044d057f3a5b9145c0ffd9a4db7f9353ddf376b7) from the stricter GPL. A new English model followed on January 2, 25% more accurate according to its makers. You can try it [in your browser](https://dkaraush.github.io/tinyasr/web/).
+- **OpenBMB's MiniCPM-o 5.5 handles text, images, sound and video.** Its [compressed files](https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf/tree/main) appeared this week under Apache-2.0. The smallest main file is 15.5 GB, but [its makers say](https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf) their memory-saving method runs the model on an iPad.
+
+**What this means for you:** before you download an open model, compare its file size with your computer's memory. Then read the license.
+
+*Numbers were checked on January 2, 2027.*
+
+## Sources
+
+- River: [River-1-Base on Hugging Face](https://huggingface.co/riverai-org/River-1-Base) and [its license](https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE)
+- Arcee: [Neo-Flash-Base](https://huggingface.co/arcee-ai/Neo-Flash-Base) and [Neo-Lite-Base](https://huggingface.co/arcee-ai/Neo-Lite-Base)
+- Agnes AI: [Agnes 3.1 Pro](https://huggingface.co/Agnes-AI/Agnes-3.1-Pro), [its license](https://huggingface.co/Agnes-AI/Agnes-3.1-Pro/blob/main/LICENSE) and [Agnes 3.1 Flash](https://huggingface.co/Agnes-AI/Agnes-3.1-Flash)
+- Preyazz: [compressed versions of Agnes 3.1 Flash](https://huggingface.co/Preyazz/Agnes-3.1-Flash-GGUF)
+- SimeronAI: [Marlin-4B on Hugging Face](https://huggingface.co/SimeronAI/Marlin-4B) and [Marlin project page](https://github.com/simeronAI/marlin)
+- Out of Scope AI Labs: [plan, code and answers of our quick try](https://github.com/OutOfScopeAI/outofscope-web/tree/e9072c0b670df000f66fa88d27c7beee0ee67dff/lab/2027-01-03-marlin-4b-quick-try)
+- Telegram Messenger: [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR), [license change](https://huggingface.co/TelegramMessenger/TinyASR/commit/044d057f3a5b9145c0ffd9a4db7f9353ddf376b7) and [browser demo](https://dkaraush.github.io/tinyasr/web/)
+- OpenBMB: [MiniCPM-o 5.5](https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf) and [its compressed files](https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf/tree/main)
+
+Found a mistake? Write to [hello@outofscope.ai](mailto:hello@outofscope.ai) and we will correct it.
