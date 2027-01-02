@@ -10,7 +10,12 @@
 - No hype words: revolutionary, game-changing, powerful, unlock, dive in.
 - No "it's not X, it's Y". No emoji. Few bold words. Sentence case in headings.
 - We say "we". Articles are signed by Out of Scope AI Labs.
-- Never copy text from a source. Explain it in our own words and link to it.
+
+**Sources and claims**
+- Link every factual claim to its original source in the text. End with a `## Sources` list: the name and link of each one. The list doesn't count towards the word limit. If we couldn't open a source, say so.
+- Don't use loaded words such as "hidden" about a company unless a source we link to uses them.
+- Every claim about a company says who said it. Explain sources in our own words. Never copy a sentence, unless it is a short quote in quotation marks.
+- Last line of every article: "Found a mistake? Write to hello@outofscope.ai and we will correct it."
 
 **Charts**
 - One message per chart, written as its title: "The prompt made no difference", not "Accuracy by prompt type".

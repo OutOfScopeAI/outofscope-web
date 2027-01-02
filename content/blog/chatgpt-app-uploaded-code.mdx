@@ -1,50 +1,66 @@
 ---
 title: "ChatGPT's desktop app sent code to OpenAI with privacy switches off"
-description: "OpenAI blames a bug and says it is deleting the data. Also this week: Google, Claude Desktop and two open models."
+description: "OpenAI says a bug caused it and that it is deleting the data. Also this week: Anthropic says it sent chat titles to another company by mistake."
 date: 2027-01-03
 published: true
 category: "this-week"
 ---
 
-On December 31, the security company mooth.ai [reported](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) that the ChatGPT desktop app sent people's code to OpenAI. It happened even with the switches for model training and usage statistics turned off.
+On December 31, security company mooth.ai [reported](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) that the ChatGPT desktop app sent people's code to OpenAI, even with the model training and usage statistics switches off.
 
 ## What the app sent
 
-The code was sent after a message in a chat opened inside a Git repository, a folder where the tool Git keeps track of changes to code.
+It happened after a message in a chat opened inside a Git repository, [mooth.ai says](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass). That is a folder where the tool Git tracks code changes.
 
-A [GitHub user's report](https://github.com/openai/codex/issues/71902) describes a test with made-up files and passwords. According to that report:
+A [GitHub user's report](https://github.com/openai/codex/issues/71902) describes a test with made-up files. It says files not yet added to Git, including text that looks like passwords, could be sent. So could changes to files Git already tracked.
 
-- Files not yet added to Git, including text that looks like passwords, could be sent.
-- Changes to a file Git already tracked were sent too.
-- A file Git was told to ignore was not sent.
+Tibo, an OpenAI employee, [replied on X](https://x.com/thsottiaux/status/2138705110570336332). He says a bug from June caused it and the feature is now disabled. He says the data was [stored](https://x.com/thsottiaux/status/2138708920264990785), but [isn't used for training](https://x.com/thsottiaux/status/2138705110570336332) if you had switched training off. OpenAI says it is [deleting the data](https://x.com/thsottiaux/status/2138708920264990785), and that it won't be able to tell people what it received. We couldn't open X, so we read his replies as quoted on the forum [Hacker News](https://news.ycombinator.com/item?id=51133672).
 
-Tibo, the OpenAI employee who replied on X, says a bug from June caused it and the feature is now disabled. He says the data was stored, but isn't used for training if you had switched training off. Nobody outside OpenAI can check that. OpenAI says it is deleting the data, and that it won't be able to tell people what it received. We don't know how many people were affected. We read his reply as quoted on the forum [Hacker News](https://news.ycombinator.com/item?id=51133672), not on X itself.
+**What this means for you:** if you used the app in a code folder, change any passwords or keys stored in those files, at the service they belong to. If you only chat, you are probably not affected. That is our reading, not OpenAI's.
 
-**What this means for you:** if you used the app in a code folder, change any passwords or keys stored in those files, at the service they belong to. If you only chat, you are probably not affected. That is our reading, not OpenAI's statement.
+## Anthropic says it sent chat titles to another company by mistake
+
+Anthropic [says it mistakenly sent](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) titles of chats, projects and things Claude made to Sift, a company it uses to detect fraud. It says this lasted from June 2024 to December 2026, on the web and in Claude Desktop. It says titles can quote what you typed, and some page addresses, which may have included a prompt, were shared too. Full conversations were not, it says.
+
+Anthropic says Sift may also have collected phone location, but only from people who had given the Claude phone app location access. It says Sift is working with it to delete the data.
+
+**What this means for you:** update the Claude phone app, refresh open web tabs and restart the desktop app, as Anthropic advises.
+
+## Claude Desktop ran a device check
+
+Anthropic [says](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) it ran a fraud prevention test from December 15 to 27, on fewer than 10% of personal accounts using Claude Desktop. It says it collected device identifiers, hardware details and settings such as VPN use, but not chats or documents. It also says the code was broader than needed and could have allowed access to more data, and that it will be more open about such tests.
+
+Anthropic says the test is off and the data is being deleted, except where the law requires keeping it, and that updating the desktop app removes the code.
+
+*Claude, which Anthropic makes, helped write this article, including both Anthropic stories.*
 
 ## Google: someone copied code from two Gemini models
 
-Google [said on December 29](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) that an attacker got into a separate test environment on December 24 and 25, and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google sees no sign that customer, user or training data was touched.
+Google [said on December 29](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) that an attacker got into a separate test environment and copied code from versions of two Gemini 4 models. Google says it sees no sign that customer, user or training data was touched.
 
-We don't know whether the attacker also got the weights, the files that make up a trained model. With those, others could run it. AI policy researcher Helen Toner [said](https://simonwillison.net/2026/Dec/30/helen-toner/) Google should make it clear if the weights were not stolen.
-
-## Claude Desktop had a hidden device check
-
-Anthropic [says](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) it ran a fraud prevention test from December 15 to 27, on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It collected device identifiers, hardware details and settings such as VPN use, but not chats or documents, the company says. Anthropic admits the code was broader than the test needed, and could have allowed access to data it says it didn't collect.
-
-It says the test is off and the data is being deleted, though some may be kept where the law requires it. Updating the app removes the code.
-
-Separately, Anthropic [says it mistakenly sent](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider) titles of chats, projects and things Claude made to Sift, a company it uses to detect fraud. This lasted from June 2024 to December 2026, on the web and in Claude Desktop. In limited cases, phone location was shared too. Titles can quote what you typed. Full conversations were not shared, it says.
-
-*This article was made with the help of Claude, which Anthropic makes.*
+It doesn't say whether the weights, the files that make up a trained model, were copied too.
 
 ## Two open models, but only one fits a laptop
 
-Anyone can download an open model. Here are two:
+Anyone can download both:
 
-- **[Marlin-4B](https://github.com/simeronAI/marlin)** (Apache-2.0 license) has a compressed version of 2.6 GB. By our reading, that fits many laptops.
-- **[River-1-Base](https://river.ai/river-1-base)** (River's own license) has 2.66 trillion parameters, the numbers a model learns in training. That is far too big for a laptop. It only continues text, so it isn't a ready chat assistant.
+- **Marlin-4B** has a compressed version of 2.6 GB, [its makers say](https://github.com/simeronAI/marlin). By our reading, that fits many laptops. License: Apache-2.0.
+- **River-1-Base** has 2.66 trillion parameters, the numbers a model learns in training, [River says](https://river.ai/river-1-base). That is far too big for a laptop. License: River's own.
 
 We haven't run either model.
 
 *Numbers were checked on January 2, 2027.*
+
+## Sources
+
+- mooth.ai: [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)
+- GitHub user jimmykane: [report 71902 in OpenAI's Codex project](https://github.com/openai/codex/issues/71902)
+- Tibo, OpenAI, on X: [first reply](https://x.com/thsottiaux/status/2138705110570336332) and [follow-up](https://x.com/thsottiaux/status/2138708920264990785) (not opened by us, read as quoted on Hacker News)
+- Hacker News: [discussion that quotes OpenAI's replies](https://news.ycombinator.com/item?id=51133672)
+- Anthropic: [Chat titles and location data erroneously shared with our fraud prevention provider](https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider)
+- Anthropic: [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- Google: [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- SimeronAI: [Marlin project page](https://github.com/simeronAI/marlin)
+- River: [Introducing River-1-Base](https://river.ai/river-1-base)
+
+Found a mistake? Write to [hello@outofscope.ai](mailto:hello@outofscope.ai) and we will correct it.
