@@ -14,6 +14,10 @@ This repo holds the website outofscope.ai (Next.js, deployed by Vercel from `mai
 8. Log each run (see below), also when it failed.
 9. This repo is public, and so are its branches and pull requests. Never put anything from `logs/`, passwords, keys, private data or paths from the owner's computer in it.
 
+## News
+
+"Our Sunday news is about the open-source AI ecosystem: new open models, tools for running them, licenses and trends. We skip scandals, hacks and closed models." Once a week: draft on Saturday, published on Sunday at 11:00, covering the last 7 days.
+
 ## Folders
 
 | Folder | What it holds |
@@ -34,7 +38,7 @@ This repo holds the website outofscope.ai (Next.js, deployed by Vercel from `mai
 
 | Command | When |
 |---|---|
-| `/news-draft` | Tuesday and Saturday |
+| `/news-draft` | Saturday, for the issue on Sunday at 11:00 |
 | `/news-write <date>` | After the owner approves the draft |
 | `/ideas` | Saturday |
 | `/test <idea>` | After the owner picks an idea |

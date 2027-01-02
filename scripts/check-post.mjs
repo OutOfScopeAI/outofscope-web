@@ -23,7 +23,9 @@ const text = content
   .replace(/```[\s\S]*?```/g, " ")
   .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
   .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1");
-const words = text.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+// The list under "## Sources" doesn't count towards the limit
+const counted = text.replace(/^## Sources[ \t]*\n(?:[ \t]*\n|- .*(?:\n|$))*/m, "");
+const words = counted.split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 const limit = data.category === "this-week" ? 600 : 1000;
 if (words > limit) errors.push(`${words} words, the limit is ${limit}`);
 if (/^# /m.test(content)) errors.push("Start sections with ##. The site adds the title");

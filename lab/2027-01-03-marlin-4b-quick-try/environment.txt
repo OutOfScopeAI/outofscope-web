@@ -1,0 +1,13 @@
+Graphics card: NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB
+Driver: 620.85.02
+Processor: 13th Gen Intel(R) Core(TM) i7-13620H
+Memory: 31 GiB
+Ollama: 0.40.26
+Model: hf.co/SimeronAI/Marlin-4B:Q4_K_M
+Ollama digest: 241dbdba3e0660833e986d987d062642b77ffc0ef1d484a0663b35b4cd9fa06e
+Format: Q4_K_M, 4.21B parameters
+License: Apache-2.0
+Maker's settings: temperature                    0 | num_ctx                        16384
+Maker's system prompt: Think concisely and directly inside <think>. Give a clear final answer.
+
+Our settings: {'seed': 1, 'num_predict': 8192}
