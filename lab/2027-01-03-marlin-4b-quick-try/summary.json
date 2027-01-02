@@ -1,0 +1,29 @@
+{
+  "note": "A quick try, not a test: two questions, asked once.",
+  "model": "hf.co/SimeronAI/Marlin-4B:Q4_K_M",
+  "ran": true,
+  "on_graphics_card_percent": 100,
+  "graphics_memory_mib": {
+    "card_total": 8151,
+    "before": 14,
+    "loaded": 3484,
+    "highest": 3486,
+    "added_at_highest": 3472
+  },
+  "load_seconds": 19.4,
+  "tokens_per_second": {
+    "each": [
+      3.5,
+      3.5
+    ],
+    "mean": 3.5
+  },
+  "seconds_per_answer": [
+    23.5,
+    51.8
+  ],
+  "tokens_per_answer": [
+    80,
+    179
+  ]
+}
